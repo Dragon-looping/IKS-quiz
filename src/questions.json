@@ -1,0 +1,7542 @@
+[
+  {
+    "id": "1-1",
+    "unit": 1,
+    "number": 1,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Indian Traditional Knowledge is also referred to as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Indian Knowledge System"
+      },
+      {
+        "id": "b",
+        "text": "Indigenous Knowledge System"
+      },
+      {
+        "id": "c",
+        "text": "Independent Knowledge System"
+      },
+      {
+        "id": "d",
+        "text": "Intellectual Knowledge System"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-2",
+    "unit": 1,
+    "number": 2,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "The term “Indian” in IKS refers to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "The broader cultural-geographical region of the Indian subcontinent"
+      },
+      {
+        "id": "b",
+        "text": "Only post-1947 India"
+      },
+      {
+        "id": "c",
+        "text": "A political party"
+      },
+      {
+        "id": "d",
+        "text": "Only North India"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-3",
+    "unit": 1,
+    "number": 3,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Knowledge in the Indian tradition emerges through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Observation and experimentation"
+      },
+      {
+        "id": "b",
+        "text": "Blind faith"
+      },
+      {
+        "id": "c",
+        "text": "Guesswork"
+      },
+      {
+        "id": "d",
+        "text": "Superstition"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-4",
+    "unit": 1,
+    "number": 4,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "The 14 Vidyasthanas were developed to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Organize and classify knowledge"
+      },
+      {
+        "id": "b",
+        "text": "Promote foreign education"
+      },
+      {
+        "id": "c",
+        "text": "Abolish traditional learning"
+      },
+      {
+        "id": "d",
+        "text": "Establish trade routes"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-5",
+    "unit": 1,
+    "number": 5,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Indian Traditional Knowledge exists in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both oral and written forms"
+      },
+      {
+        "id": "b",
+        "text": "Only written form"
+      },
+      {
+        "id": "c",
+        "text": "Only oral form"
+      },
+      {
+        "id": "d",
+        "text": "Only digital form"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-6",
+    "unit": 1,
+    "number": 6,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Which of the following is part of the Literary Tradition?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vedic literature"
+      },
+      {
+        "id": "b",
+        "text": "Folk storytelling"
+      },
+      {
+        "id": "c",
+        "text": "Guru–Shishya Parampara"
+      },
+      {
+        "id": "d",
+        "text": "Food habits"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-7",
+    "unit": 1,
+    "number": 7,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Guru–Shishya Parampara belongs to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Non-Literary Tradition"
+      },
+      {
+        "id": "b",
+        "text": "Modern Education System"
+      },
+      {
+        "id": "c",
+        "text": "Literary Tradition"
+      },
+      {
+        "id": "d",
+        "text": "Colonial Administration"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-8",
+    "unit": 1,
+    "number": 8,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Ayurveda and Yoga are related to the domain of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Health and Medicine"
+      },
+      {
+        "id": "b",
+        "text": "Governance"
+      },
+      {
+        "id": "c",
+        "text": "Trade"
+      },
+      {
+        "id": "d",
+        "text": "Defense"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-9",
+    "unit": 1,
+    "number": 9,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Indian Traditional Knowledge promotes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainable development"
+      },
+      {
+        "id": "b",
+        "text": "Industrialisation"
+      },
+      {
+        "id": "c",
+        "text": "Cultural erosion"
+      },
+      {
+        "id": "d",
+        "text": "Nationalism"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-10",
+    "unit": 1,
+    "number": 10,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "IKS integrates Jnana, Vijnana, and:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jeevan Darshan"
+      },
+      {
+        "id": "b",
+        "text": "Artha"
+      },
+      {
+        "id": "c",
+        "text": "Kama"
+      },
+      {
+        "id": "d",
+        "text": "Moksha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-11",
+    "unit": 1,
+    "number": 11,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "One major importance of IKS is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Strengthening civilizational continuity"
+      },
+      {
+        "id": "b",
+        "text": "Promoting superstition"
+      },
+      {
+        "id": "c",
+        "text": "Promoting Westernisation of Indian Knowledge"
+      },
+      {
+        "id": "d",
+        "text": "Strengthening Colonial Values"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-12",
+    "unit": 1,
+    "number": 12,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Knowledge becomes a “system” when it is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Structured and logically arranged"
+      },
+      {
+        "id": "b",
+        "text": "Randomly collected"
+      },
+      {
+        "id": "c",
+        "text": "Politically controlled"
+      },
+      {
+        "id": "d",
+        "text": "Ignored"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-13",
+    "unit": 1,
+    "number": 13,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "The Indian Knowledge System aligns with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scientific inquiry with ethical foundations"
+      },
+      {
+        "id": "b",
+        "text": "Skepticism"
+      },
+      {
+        "id": "c",
+        "text": "Superstition only"
+      },
+      {
+        "id": "d",
+        "text": "Colonial dominance"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-14",
+    "unit": 1,
+    "number": 14,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "Non-literary traditions are preserved through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lived practices and performance"
+      },
+      {
+        "id": "b",
+        "text": "Manuscripts only"
+      },
+      {
+        "id": "c",
+        "text": "Foreign documentation"
+      },
+      {
+        "id": "d",
+        "text": "Online platforms only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-15",
+    "unit": 1,
+    "number": 15,
+    "topic": "1.1 Indian Traditional/Indigenous Knowledge: Definition, Types, Scope, and Importance (1-15)",
+    "text": "The study of IKS aims to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Address contemporary challenges using traditional wisdom"
+      },
+      {
+        "id": "b",
+        "text": "Promote nostalgia only"
+      },
+      {
+        "id": "c",
+        "text": "Replace modern education completely"
+      },
+      {
+        "id": "d",
+        "text": "Limit knowledge to religious texts"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-16",
+    "unit": 1,
+    "number": 16,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "Indian Knowledge System (IKS) is described as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A civilizational and multidisciplinary framework"
+      },
+      {
+        "id": "b",
+        "text": "A purely religious framework"
+      },
+      {
+        "id": "c",
+        "text": "A colonial academic model"
+      },
+      {
+        "id": "d",
+        "text": "A modern technological invention"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-17",
+    "unit": 1,
+    "number": 17,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "IKS integrates which three core dimensions?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jnana, Vijnana, Jeevana Darshana"
+      },
+      {
+        "id": "b",
+        "text": "Dharma, Artha, Kama"
+      },
+      {
+        "id": "c",
+        "text": "Religion, Politics, Economy"
+      },
+      {
+        "id": "d",
+        "text": "Theory, Practice, Trade"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-18",
+    "unit": 1,
+    "number": 18,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The term “Darshana” means:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ritual practice"
+      },
+      {
+        "id": "b",
+        "text": "Meditation technique"
+      },
+      {
+        "id": "c",
+        "text": "A way of seeing"
+      },
+      {
+        "id": "d",
+        "text": "Temple worship"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-19",
+    "unit": 1,
+    "number": 19,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The six classical philosophical systems are collectively known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shad-Darshanas"
+      },
+      {
+        "id": "b",
+        "text": "Vedangas"
+      },
+      {
+        "id": "c",
+        "text": "Saptaprakriti"
+      },
+      {
+        "id": "d",
+        "text": "Upavedas"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-20",
+    "unit": 1,
+    "number": 20,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The Samkhya system proposes dualism between:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Purusha and Prakriti"
+      },
+      {
+        "id": "b",
+        "text": "Dharma and Karma"
+      },
+      {
+        "id": "c",
+        "text": "Atman and Brahman"
+      },
+      {
+        "id": "d",
+        "text": "Matter and Energy"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-21",
+    "unit": 1,
+    "number": 21,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The Yoga system was systematized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Patanjali"
+      },
+      {
+        "id": "b",
+        "text": "Kapila"
+      },
+      {
+        "id": "c",
+        "text": "Kanada"
+      },
+      {
+        "id": "d",
+        "text": "Jaimini"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-22",
+    "unit": 1,
+    "number": 22,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The Nyaya system is primarily associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Logic and reasoning"
+      },
+      {
+        "id": "b",
+        "text": "Devotion"
+      },
+      {
+        "id": "c",
+        "text": "Poetry"
+      },
+      {
+        "id": "d",
+        "text": "Astronomy"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-23",
+    "unit": 1,
+    "number": 23,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The Sulba Sutras are associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geometry and altar construction"
+      },
+      {
+        "id": "b",
+        "text": "Political science"
+      },
+      {
+        "id": "c",
+        "text": "Ayurveda"
+      },
+      {
+        "id": "d",
+        "text": "Music theory"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-24",
+    "unit": 1,
+    "number": 24,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The medical tradition associated with surgical techniques is linked to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sushruta"
+      },
+      {
+        "id": "b",
+        "text": "Aryabhata"
+      },
+      {
+        "id": "c",
+        "text": "Charaka"
+      },
+      {
+        "id": "d",
+        "text": "Gautama"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-25",
+    "unit": 1,
+    "number": 25,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The Iron Pillar of Delhi is an example of advanced:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Metallurgy"
+      },
+      {
+        "id": "b",
+        "text": "Temple art"
+      },
+      {
+        "id": "c",
+        "text": "Literature"
+      },
+      {
+        "id": "d",
+        "text": "Agriculture"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-26",
+    "unit": 1,
+    "number": 26,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "The Arthashastra discusses principles of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Administration and statecraft"
+      },
+      {
+        "id": "b",
+        "text": "Surgery"
+      },
+      {
+        "id": "c",
+        "text": "Commerce and Economics"
+      },
+      {
+        "id": "d",
+        "text": "Ritual chanting"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-27",
+    "unit": 1,
+    "number": 27,
+    "topic": "IKS as a Multidisciplinary Domain: Philosophy, Science, Technology, Arts, and Literature (16- 27)",
+    "text": "Temple architecture in IKS required knowledge of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Geometry and engineering"
+      },
+      {
+        "id": "b",
+        "text": "Only art"
+      },
+      {
+        "id": "c",
+        "text": "Only sculpture"
+      },
+      {
+        "id": "d",
+        "text": "Only religion"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-28",
+    "unit": 1,
+    "number": 28,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Takshashila was established around:",
+    "options": [
+      {
+        "id": "a",
+        "text": "6th century BCE"
+      },
+      {
+        "id": "b",
+        "text": "12th century CE"
+      },
+      {
+        "id": "c",
+        "text": "5th century CE"
+      },
+      {
+        "id": "d",
+        "text": "2nd century CE"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-29",
+    "unit": 1,
+    "number": 29,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Takshashila was located in the present-day:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pakistan"
+      },
+      {
+        "id": "b",
+        "text": "Nepal"
+      },
+      {
+        "id": "c",
+        "text": "India"
+      },
+      {
+        "id": "d",
+        "text": "Sri Lanka"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-30",
+    "unit": 1,
+    "number": 30,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Takshashila functioned primarily as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A cluster of independent teachers"
+      },
+      {
+        "id": "b",
+        "text": "A centralized university with fixed syllabus"
+      },
+      {
+        "id": "c",
+        "text": "A monastery only"
+      },
+      {
+        "id": "d",
+        "text": "A military academy only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-31",
+    "unit": 1,
+    "number": 31,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Which of the following scholars is associated with Takshashila?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Panini"
+      },
+      {
+        "id": "b",
+        "text": "Kumaragupta I"
+      },
+      {
+        "id": "c",
+        "text": "Xuanzang"
+      },
+      {
+        "id": "d",
+        "text": "Bakhtiyar Khilji"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-32",
+    "unit": 1,
+    "number": 32,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Nalanda University was established in the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "5th century CE"
+      },
+      {
+        "id": "b",
+        "text": "6th century BCE"
+      },
+      {
+        "id": "c",
+        "text": "8 th century CE"
+      },
+      {
+        "id": "d",
+        "text": "10th century CE"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-33",
+    "unit": 1,
+    "number": 33,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Nalanda was founded by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kumaragupta I"
+      },
+      {
+        "id": "b",
+        "text": "Harsha"
+      },
+      {
+        "id": "c",
+        "text": "Ashoka"
+      },
+      {
+        "id": "d",
+        "text": "Chandragupta Maurya"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-34",
+    "unit": 1,
+    "number": 34,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Approximately how many students studied at Nalanda according to Chinese travelers?",
+    "options": [
+      {
+        "id": "a",
+        "text": "10,000"
+      },
+      {
+        "id": "b",
+        "text": "1,000"
+      },
+      {
+        "id": "c",
+        "text": "5,bs"
+      },
+      {
+        "id": "d",
+        "text": "20,000"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-35",
+    "unit": 1,
+    "number": 35,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Nalanda’s famous library was known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dharmaganja"
+      },
+      {
+        "id": "b",
+        "text": "Ratnavali"
+      },
+      {
+        "id": "c",
+        "text": "Arthashala"
+      },
+      {
+        "id": "d",
+        "text": "Granthagriha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-36",
+    "unit": 1,
+    "number": 36,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Nalanda was destroyed in 1193 CE by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bakhtiyar Khilji"
+      },
+      {
+        "id": "b",
+        "text": "Mahmud of Ghazni"
+      },
+      {
+        "id": "c",
+        "text": "Timur"
+      },
+      {
+        "id": "d",
+        "text": "Aurangzeb"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-37",
+    "unit": 1,
+    "number": 37,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "The Gurukula system was characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Residential learning with the teacher"
+      },
+      {
+        "id": "b",
+        "text": "Distance learning"
+      },
+      {
+        "id": "c",
+        "text": "Written examinations only"
+      },
+      {
+        "id": "d",
+        "text": "Digital instruction"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-38",
+    "unit": 1,
+    "number": 38,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "In the Gurukula system, education emphasized:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Moral, spiritual, and intellectual development"
+      },
+      {
+        "id": "b",
+        "text": "Only vocational skills"
+      },
+      {
+        "id": "c",
+        "text": "Only academic knowledge"
+      },
+      {
+        "id": "d",
+        "text": "Military training alone"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-39",
+    "unit": 1,
+    "number": 39,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Intellectual debates in traditional education promoted:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Analytical thinking"
+      },
+      {
+        "id": "b",
+        "text": "Blind acceptance"
+      },
+      {
+        "id": "c",
+        "text": "Political propaganda"
+      },
+      {
+        "id": "d",
+        "text": "Memorization only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-40",
+    "unit": 1,
+    "number": 40,
+    "topic": "1.3 - Traditional Education System: Takshashila And Nalanda University; Pedagogical Methods: Gurukula System, Oral Traditions, And Experiential Learning (28 - 40)",
+    "text": "Ancient Indian education was described as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dynamic, dialogical, and holistic"
+      },
+      {
+        "id": "b",
+        "text": "Limited to religious teaching"
+      },
+      {
+        "id": "c",
+        "text": "Static and dogmatic"
+      },
+      {
+        "id": "d",
+        "text": "Restricted to elite groups only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-41",
+    "unit": 1,
+    "number": 41,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "Indian culture is described as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "An evolving system of beliefs, practices, and institutions"
+      },
+      {
+        "id": "b",
+        "text": "A static set of rituals"
+      },
+      {
+        "id": "c",
+        "text": "A modern political construct"
+      },
+      {
+        "id": "d",
+        "text": "A foreign cultural import"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-42",
+    "unit": 1,
+    "number": 42,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "Culture includes which of the following elements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Both tangible and intangible aspects"
+      },
+      {
+        "id": "b",
+        "text": "Only art and architecture"
+      },
+      {
+        "id": "c",
+        "text": "Only religion"
+      },
+      {
+        "id": "d",
+        "text": "Only social customs"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-43",
+    "unit": 1,
+    "number": 43,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "Which of the following is a tangible aspect of culture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Monuments"
+      },
+      {
+        "id": "b",
+        "text": "Beliefs"
+      },
+      {
+        "id": "c",
+        "text": "Ethical norms"
+      },
+      {
+        "id": "d",
+        "text": "Social attitudes"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-44",
+    "unit": 1,
+    "number": 44,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "Which of the following is an intangible aspect of culture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Religious philosophies"
+      },
+      {
+        "id": "b",
+        "text": "Coins"
+      },
+      {
+        "id": "c",
+        "text": "Architecture"
+      },
+      {
+        "id": "d",
+        "text": "Clothing"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-45",
+    "unit": 1,
+    "number": 45,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "The concept of “unity in diversity” reflects Indian culture’s:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pluralism"
+      },
+      {
+        "id": "b",
+        "text": "Isolation"
+      },
+      {
+        "id": "c",
+        "text": "Uniformity"
+      },
+      {
+        "id": "d",
+        "text": "Rigidity"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-46",
+    "unit": 1,
+    "number": 46,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "The Indo-Greeks influenced Indian culture mainly through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gandhara art"
+      },
+      {
+        "id": "b",
+        "text": "Agriculture"
+      },
+      {
+        "id": "c",
+        "text": "Printing technology"
+      },
+      {
+        "id": "d",
+        "text": "Commerce and Economics"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-47",
+    "unit": 1,
+    "number": 47,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "The Taj Mahal represents a synthesis of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Persian and Indian styles"
+      },
+      {
+        "id": "b",
+        "text": "Chinese and Indian styles"
+      },
+      {
+        "id": "c",
+        "text": "British and Mughal styles"
+      },
+      {
+        "id": "d",
+        "text": "Greek and Roman styles"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-48",
+    "unit": 1,
+    "number": 48,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "Maritime trade on India’s western coast connected it with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mesopotamia and West Asia"
+      },
+      {
+        "id": "b",
+        "text": "Europe only"
+      },
+      {
+        "id": "c",
+        "text": "Japan"
+      },
+      {
+        "id": "d",
+        "text": "South America"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-49",
+    "unit": 1,
+    "number": 49,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "The Chola expeditions facilitated cultural exchange with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Southeast Asia"
+      },
+      {
+        "id": "b",
+        "text": "Africa"
+      },
+      {
+        "id": "c",
+        "text": "China"
+      },
+      {
+        "id": "d",
+        "text": "Europe"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-50",
+    "unit": 1,
+    "number": 50,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "British colonization introduced:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Western education and modern institutions"
+      },
+      {
+        "id": "b",
+        "text": "Only religious reforms"
+      },
+      {
+        "id": "c",
+        "text": "Temple-based administration"
+      },
+      {
+        "id": "d",
+        "text": "Vedic education"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-51",
+    "unit": 1,
+    "number": 51,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "Cultural nationalism emerged primarily as a response to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Colonial domination"
+      },
+      {
+        "id": "b",
+        "text": "Mughal rule"
+      },
+      {
+        "id": "c",
+        "text": "Natural disasters"
+      },
+      {
+        "id": "d",
+        "text": "Trade expansion"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-52",
+    "unit": 1,
+    "number": 52,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "The Himalayas influenced Indian culture by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shaping climate and providing protection"
+      },
+      {
+        "id": "b",
+        "text": "Preventing all contact with other regions"
+      },
+      {
+        "id": "c",
+        "text": "Promoting desert culture"
+      },
+      {
+        "id": "d",
+        "text": "Eliminating trade routes"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-53",
+    "unit": 1,
+    "number": 53,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "The Indo-Gangetic plains supported:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agricultural prosperity and urbanization"
+      },
+      {
+        "id": "b",
+        "text": "Mining economy"
+      },
+      {
+        "id": "c",
+        "text": "Desert trade caravans"
+      },
+      {
+        "id": "d",
+        "text": "Nomadic culture only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-54",
+    "unit": 1,
+    "number": 54,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "The Vindhya-Satpura ranges contributed to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Development of Dravidian languages"
+      },
+      {
+        "id": "b",
+        "text": "Isolation from trade"
+      },
+      {
+        "id": "c",
+        "text": "Elimination of regional diversity"
+      },
+      {
+        "id": "d",
+        "text": "Complete cultural uniformity"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-55",
+    "unit": 1,
+    "number": 55,
+    "topic": "1.4 - Introduction to Indian Civilization and Culture:  Indian Culture (41–55)",
+    "text": "Indian culture is best described as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pluralistic, adaptive, and evolving"
+      },
+      {
+        "id": "b",
+        "text": "Static and unchanging"
+      },
+      {
+        "id": "c",
+        "text": "Limited to religious texts"
+      },
+      {
+        "id": "d",
+        "text": "Homogeneous and rigid"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-56",
+    "unit": 1,
+    "number": 56,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Historical sources used to reconstruct Indian culture are broadly classified into:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Literary and Archaeological"
+      },
+      {
+        "id": "b",
+        "text": "Religious and Secular"
+      },
+      {
+        "id": "c",
+        "text": "Ancient and Modern"
+      },
+      {
+        "id": "d",
+        "text": "Political and Economic"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-57",
+    "unit": 1,
+    "number": 57,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Archaeology is particularly important for studying:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prehistory and protohistory"
+      },
+      {
+        "id": "b",
+        "text": "Medieval trade only"
+      },
+      {
+        "id": "c",
+        "text": "Colonial administration"
+      },
+      {
+        "id": "d",
+        "text": "Modern India"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-58",
+    "unit": 1,
+    "number": 58,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Prehistory refers to the period:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Before the advent of writing"
+      },
+      {
+        "id": "b",
+        "text": "During British rule"
+      },
+      {
+        "id": "c",
+        "text": "During Gupta period"
+      },
+      {
+        "id": "d",
+        "text": "After independence"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-59",
+    "unit": 1,
+    "number": 59,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Protohistory refers to a period where:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Writing existed but remains undeciphered"
+      },
+      {
+        "id": "b",
+        "text": "No material remains exist"
+      },
+      {
+        "id": "c",
+        "text": "Modern languages developed"
+      },
+      {
+        "id": "d",
+        "text": "Foreign invasions began"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-60",
+    "unit": 1,
+    "number": 60,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Which of the following is an example of archaeological evidence?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Stone tools and microliths"
+      },
+      {
+        "id": "b",
+        "text": "Tripitaka"
+      },
+      {
+        "id": "c",
+        "text": "Arthashastra"
+      },
+      {
+        "id": "d",
+        "text": "Upanishads"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-61",
+    "unit": 1,
+    "number": 61,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "The Indus Valley Civilization is dated approximately to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "3000–1500 BCE"
+      },
+      {
+        "id": "b",
+        "text": "1500–500 BCE"
+      },
+      {
+        "id": "c",
+        "text": "600–300 BCE"
+      },
+      {
+        "id": "d",
+        "text": "500–100 CE"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-62",
+    "unit": 1,
+    "number": 62,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Which of the following Indus sites revealed advanced urban planning?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Harappa"
+      },
+      {
+        "id": "b",
+        "text": "Taxila"
+      },
+      {
+        "id": "c",
+        "text": "Nalanda"
+      },
+      {
+        "id": "d",
+        "text": "Pataliputra"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-63",
+    "unit": 1,
+    "number": 63,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Rock paintings at Bhimbetka primarily depict:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hunting scenes and animals"
+      },
+      {
+        "id": "b",
+        "text": "Royal ceremonies"
+      },
+      {
+        "id": "c",
+        "text": "Temple rituals"
+      },
+      {
+        "id": "d",
+        "text": "Foreign invasions"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-64",
+    "unit": 1,
+    "number": 64,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Carbon-14 dating is used in archaeology to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Establish chronology"
+      },
+      {
+        "id": "b",
+        "text": "Translate manuscripts"
+      },
+      {
+        "id": "c",
+        "text": "Identify languages"
+      },
+      {
+        "id": "d",
+        "text": "Interpret myths"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-65",
+    "unit": 1,
+    "number": 65,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "The four Vedas include all EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ayurveda"
+      },
+      {
+        "id": "b",
+        "text": "Rigveda"
+      },
+      {
+        "id": "c",
+        "text": "Samaveda"
+      },
+      {
+        "id": "d",
+        "text": "Yajurveda"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-66",
+    "unit": 1,
+    "number": 66,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "The Tripitaka is associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jainism"
+      },
+      {
+        "id": "b",
+        "text": "Buddhism"
+      },
+      {
+        "id": "c",
+        "text": "Hinduism"
+      },
+      {
+        "id": "d",
+        "text": "Sikhism"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-67",
+    "unit": 1,
+    "number": 67,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Rajatarangini provides historical information about:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kashmir"
+      },
+      {
+        "id": "b",
+        "text": "Magadha"
+      },
+      {
+        "id": "c",
+        "text": "Tamil Nadu"
+      },
+      {
+        "id": "d",
+        "text": "Gujarat"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-68",
+    "unit": 1,
+    "number": 68,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Foreign travellers who described India include:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Xuanzang"
+      },
+      {
+        "id": "b",
+        "text": "Ashoka"
+      },
+      {
+        "id": "c",
+        "text": "Aryabhata"
+      },
+      {
+        "id": "d",
+        "text": "Panini"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-69",
+    "unit": 1,
+    "number": 69,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "Agricultural festivals such as Pongal and Baisakhi reflect:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ecological awareness and community bonding"
+      },
+      {
+        "id": "b",
+        "text": "Military victories"
+      },
+      {
+        "id": "c",
+        "text": "Colonial reforms"
+      },
+      {
+        "id": "d",
+        "text": "Industrialization"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-70",
+    "unit": 1,
+    "number": 70,
+    "topic": "1.5 - Sources of Knowledge on Indian Culture (56–70)",
+    "text": "A holistic understanding of Indian culture requires:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Integration of archaeological, literary, and traditional sources"
+      },
+      {
+        "id": "b",
+        "text": "Only an archaeological study"
+      },
+      {
+        "id": "c",
+        "text": "Only literary analysis"
+      },
+      {
+        "id": "d",
+        "text": "Only foreign accounts"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-71",
+    "unit": 1,
+    "number": 71,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "The Mature Harappan phase is generally dated to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "2600–1900 BCE"
+      },
+      {
+        "id": "b",
+        "text": "3300–2600 BCE"
+      },
+      {
+        "id": "c",
+        "text": "7000–5000 BCE"
+      },
+      {
+        "id": "d",
+        "text": "1500–1000 BCE"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-72",
+    "unit": 1,
+    "number": 72,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "The Harappan Civilization is also known as the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Indus–Saraswati Civilization"
+      },
+      {
+        "id": "b",
+        "text": "Ganga Civilization"
+      },
+      {
+        "id": "c",
+        "text": "Mauryan Civilization"
+      },
+      {
+        "id": "d",
+        "text": "Vedic Civilization"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-73",
+    "unit": 1,
+    "number": 73,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "The Saraswati River is identified with the paleo-channel of the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Yamuna"
+      },
+      {
+        "id": "b",
+        "text": "Ghaggar-Hakra"
+      },
+      {
+        "id": "c",
+        "text": "Narmada"
+      },
+      {
+        "id": "d",
+        "text": "Yamuna"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-74",
+    "unit": 1,
+    "number": 74,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "Harappan cities were divided into:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Citadel and Lower Town"
+      },
+      {
+        "id": "b",
+        "text": "Temple and Market"
+      },
+      {
+        "id": "c",
+        "text": "Palace and Slums"
+      },
+      {
+        "id": "d",
+        "text": "Port and Village"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-75",
+    "unit": 1,
+    "number": 75,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "A notable feature of Harappan houses was",
+    "options": [
+      {
+        "id": "a",
+        "text": "Private bathrooms with drainage outlets"
+      },
+      {
+        "id": "b",
+        "text": "Lack of drainage"
+      },
+      {
+        "id": "c",
+        "text": "Shared public bathrooms only"
+      },
+      {
+        "id": "d",
+        "text": "Wooden construction only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-76",
+    "unit": 1,
+    "number": 76,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "The Great Bath is located at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mohenjo-daro"
+      },
+      {
+        "id": "b",
+        "text": "Dholavira"
+      },
+      {
+        "id": "c",
+        "text": "Lothal"
+      },
+      {
+        "id": "d",
+        "text": "Harappa"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-77",
+    "unit": 1,
+    "number": 77,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "Dholavira is particularly famous for its:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Water harvesting system"
+      },
+      {
+        "id": "b",
+        "text": "Military fortifications"
+      },
+      {
+        "id": "c",
+        "text": "Palace complex"
+      },
+      {
+        "id": "d",
+        "text": "Pyramid structures"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-78",
+    "unit": 1,
+    "number": 78,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "Lothal is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "One of the earliest dockyards"
+      },
+      {
+        "id": "b",
+        "text": "A mining centre"
+      },
+      {
+        "id": "c",
+        "text": "A religious capital"
+      },
+      {
+        "id": "d",
+        "text": "A Vedic school"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-79",
+    "unit": 1,
+    "number": 79,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "In Mesopotamian texts, the Harappan region was referred to as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Meluha"
+      },
+      {
+        "id": "b",
+        "text": "Aryavarta"
+      },
+      {
+        "id": "c",
+        "text": "Indika"
+      },
+      {
+        "id": "d",
+        "text": "Ikshvaku"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-80",
+    "unit": 1,
+    "number": 80,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "Harappan exports included all EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Iron weapons"
+      },
+      {
+        "id": "b",
+        "text": "Cotton textiles"
+      },
+      {
+        "id": "c",
+        "text": "Beads"
+      },
+      {
+        "id": "d",
+        "text": "Shell bangles"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-81",
+    "unit": 1,
+    "number": 81,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "The famous bronze “Dancing Girl” statue reflects Harappan skill in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Metallurgy"
+      },
+      {
+        "id": "b",
+        "text": "Stone carving"
+      },
+      {
+        "id": "c",
+        "text": "Textile weaving"
+      },
+      {
+        "id": "d",
+        "text": "Painting"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-82",
+    "unit": 1,
+    "number": 82,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "The Indus script remains:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Undeciphered"
+      },
+      {
+        "id": "b",
+        "text": "Partially translated"
+      },
+      {
+        "id": "c",
+        "text": "Fully deciphered"
+      },
+      {
+        "id": "d",
+        "text": "Written in Sanskrit"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-83",
+    "unit": 1,
+    "number": 83,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "One major factor suggested for the decline of the Harappan Civilization is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Climate change and river shifts"
+      },
+      {
+        "id": "b",
+        "text": "Nuclear warfare"
+      },
+      {
+        "id": "c",
+        "text": "Immediate invasion"
+      },
+      {
+        "id": "d",
+        "text": "Epidemic disease only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-84",
+    "unit": 1,
+    "number": 84,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "The greatest contribution of the Harappan Civilization was:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scientific urban planning and sanitation"
+      },
+      {
+        "id": "b",
+        "text": "Monumental pyramids"
+      },
+      {
+        "id": "c",
+        "text": "Massive statues"
+      },
+      {
+        "id": "d",
+        "text": "Military conquest"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-85",
+    "unit": 1,
+    "number": 85,
+    "topic": "1.6 - Civilization and Technological Advances (71 -85)",
+    "text": "The Harappan drainage system indicates awareness of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Public health and sanitation"
+      },
+      {
+        "id": "b",
+        "text": "Military strategy"
+      },
+      {
+        "id": "c",
+        "text": "Religious hierarchy"
+      },
+      {
+        "id": "d",
+        "text": "Royal luxury"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-86",
+    "unit": 1,
+    "number": 86,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The term “Purushartha” refers to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Goals of human life"
+      },
+      {
+        "id": "b",
+        "text": "Social classes"
+      },
+      {
+        "id": "c",
+        "text": "Political institutions"
+      },
+      {
+        "id": "d",
+        "text": "Religious rituals only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-87",
+    "unit": 1,
+    "number": 87,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The four Purusharthas include all EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Karma"
+      },
+      {
+        "id": "b",
+        "text": "Artha"
+      },
+      {
+        "id": "c",
+        "text": "Dharma"
+      },
+      {
+        "id": "d",
+        "text": "Moksha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-88",
+    "unit": 1,
+    "number": 88,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "Dharma primarily represents:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Righteousness and duty"
+      },
+      {
+        "id": "b",
+        "text": "Emotional desire"
+      },
+      {
+        "id": "c",
+        "text": "Wealth accumulation"
+      },
+      {
+        "id": "d",
+        "text": "Political conquest"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-89",
+    "unit": 1,
+    "number": 89,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "Artha in the Purushartha framework signifies:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Material prosperity"
+      },
+      {
+        "id": "b",
+        "text": "Liberation"
+      },
+      {
+        "id": "c",
+        "text": "Ritual sacrifice"
+      },
+      {
+        "id": "d",
+        "text": "Renunciation"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-90",
+    "unit": 1,
+    "number": 90,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "Moksha refers to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Liberation from worldly bonds"
+      },
+      {
+        "id": "b",
+        "text": "Economic success"
+      },
+      {
+        "id": "c",
+        "text": "Social mobility"
+      },
+      {
+        "id": "d",
+        "text": "Political authority"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-91",
+    "unit": 1,
+    "number": 91,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The Ashrama system divides life into:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Four stages"
+      },
+      {
+        "id": "b",
+        "text": "Three stages"
+      },
+      {
+        "id": "c",
+        "text": "Five stages"
+      },
+      {
+        "id": "d",
+        "text": "Two stages"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-92",
+    "unit": 1,
+    "number": 92,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The first stage of life in Chaturashrama Dharma is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Brahmacharya"
+      },
+      {
+        "id": "b",
+        "text": "Vanaprastha"
+      },
+      {
+        "id": "c",
+        "text": "Sannyasa"
+      },
+      {
+        "id": "d",
+        "text": "Grihastha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-93",
+    "unit": 1,
+    "number": 93,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "Brahmacharya primarily focused on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vedic study and discipline"
+      },
+      {
+        "id": "b",
+        "text": "Warfare"
+      },
+      {
+        "id": "c",
+        "text": "Trade"
+      },
+      {
+        "id": "d",
+        "text": "Political administration"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-94",
+    "unit": 1,
+    "number": 94,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The Grihastha stage was considered important because it:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Supported other Ashramas economically"
+      },
+      {
+        "id": "b",
+        "text": "Promoted renunciation"
+      },
+      {
+        "id": "c",
+        "text": "Rejected social duties"
+      },
+      {
+        "id": "d",
+        "text": "Avoided ritual practices"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-95",
+    "unit": 1,
+    "number": 95,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "Vanaprastha and Sannyasa stages encouraged:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spiritual reflection and detachment"
+      },
+      {
+        "id": "b",
+        "text": "Material wealth"
+      },
+      {
+        "id": "c",
+        "text": "Political expansion"
+      },
+      {
+        "id": "d",
+        "text": "Military training"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-96",
+    "unit": 1,
+    "number": 96,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The four Varnas include all EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nishada"
+      },
+      {
+        "id": "b",
+        "text": "Kshatriya"
+      },
+      {
+        "id": "c",
+        "text": "Vaishya"
+      },
+      {
+        "id": "d",
+        "text": "Brahmana"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-97",
+    "unit": 1,
+    "number": 97,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "In early Vedic society, the Varna system was initially:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fluid and profession-based"
+      },
+      {
+        "id": "b",
+        "text": "Completely rigid and hereditary"
+      },
+      {
+        "id": "c",
+        "text": "Based only on wealth"
+      },
+      {
+        "id": "d",
+        "text": "Determined by kings"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-98",
+    "unit": 1,
+    "number": 98,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The Mahajanapadas emerged mainly during:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sixth to fourth centuries BCE"
+      },
+      {
+        "id": "b",
+        "text": "Gupta period"
+      },
+      {
+        "id": "c",
+        "text": "Harappan period"
+      },
+      {
+        "id": "d",
+        "text": "Mughal period"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-99",
+    "unit": 1,
+    "number": 99,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The Guru–Shishya tradition is closely linked to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Brahmacharya"
+      },
+      {
+        "id": "b",
+        "text": "Sannyasa"
+      },
+      {
+        "id": "c",
+        "text": "Vanaprastha"
+      },
+      {
+        "id": "d",
+        "text": "Grihastha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "1-100",
+    "unit": 1,
+    "number": 100,
+    "topic": "1.7 - Influence of Social and Political Structures (81 -100)",
+    "text": "The combined effect of Purusharthas and Varnashrama Dharma ensured:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cultural discontinuity"
+      },
+      {
+        "id": "b",
+        "text": "Ethical integration and knowledge preservation"
+      },
+      {
+        "id": "c",
+        "text": "Political chaos"
+      },
+      {
+        "id": "d",
+        "text": "Abolition of ritual traditions"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-1",
+    "unit": 2,
+    "number": 1,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Sustainability in Indian Knowledge Systems mainly emphasizes:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Harmony between humans and nature"
+      },
+      {
+        "id": "b",
+        "text": "Exploitation of natural resources"
+      },
+      {
+        "id": "c",
+        "text": "Industrial expansion"
+      },
+      {
+        "id": "d",
+        "text": "Urban development"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-2",
+    "unit": 2,
+    "number": 2,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Vedic texts view nature as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sacred and life-sustaining"
+      },
+      {
+        "id": "b",
+        "text": "A resource to be consumed"
+      },
+      {
+        "id": "c",
+        "text": "Separate from human life"
+      },
+      {
+        "id": "d",
+        "text": "Economically insignificant"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-3",
+    "unit": 2,
+    "number": 3,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Which of the following reflects environmental awareness in Vedic thought?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Panchamahabhutas"
+      },
+      {
+        "id": "b",
+        "text": "Industrialization"
+      },
+      {
+        "id": "c",
+        "text": "Urban planning"
+      },
+      {
+        "id": "d",
+        "text": "Capitalism"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-4",
+    "unit": 2,
+    "number": 4,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Traditional Indian architecture is considered sustainable because it:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Adapts to climate and environment"
+      },
+      {
+        "id": "b",
+        "text": "Uses imported materials"
+      },
+      {
+        "id": "c",
+        "text": "Depends on air-conditioning"
+      },
+      {
+        "id": "d",
+        "text": "Avoids natural light"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-5",
+    "unit": 2,
+    "number": 5,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Vastu Shastra mainly deals with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Spatial harmony and energy balance"
+      },
+      {
+        "id": "b",
+        "text": "Decoration of buildings"
+      },
+      {
+        "id": "c",
+        "text": "Structural engineering"
+      },
+      {
+        "id": "d",
+        "text": "Urban commercialization"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-6",
+    "unit": 2,
+    "number": 6,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Stepwells (Baolis/Vavs) were primarily built for:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Water conservation and access"
+      },
+      {
+        "id": "b",
+        "text": "Storage of grains"
+      },
+      {
+        "id": "c",
+        "text": "Religious ceremonies only"
+      },
+      {
+        "id": "d",
+        "text": "Military use"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-7",
+    "unit": 2,
+    "number": 7,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Johads are traditional structures used for:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rainwater harvesting"
+      },
+      {
+        "id": "b",
+        "text": "Irrigation through canals"
+      },
+      {
+        "id": "c",
+        "text": "Flood control dams"
+      },
+      {
+        "id": "d",
+        "text": "Temple construction"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-8",
+    "unit": 2,
+    "number": 8,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Water harvesting systems in ancient India helped in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ensuring water availability during dry seasons"
+      },
+      {
+        "id": "b",
+        "text": "Increasing water wastage"
+      },
+      {
+        "id": "c",
+        "text": "Promoting urban flooding"
+      },
+      {
+        "id": "d",
+        "text": "Reducing agricultural activity"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-9",
+    "unit": 2,
+    "number": 9,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Ancient Indian agricultural practices focused on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Long-term soil fertility"
+      },
+      {
+        "id": "b",
+        "text": "Chemical fertilizers"
+      },
+      {
+        "id": "c",
+        "text": "Monoculture farming"
+      },
+      {
+        "id": "d",
+        "text": "Mechanized farming"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-10",
+    "unit": 2,
+    "number": 10,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Crop rotation was practiced mainly to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Improve soil nutrients"
+      },
+      {
+        "id": "b",
+        "text": "Increase soil erosion"
+      },
+      {
+        "id": "c",
+        "text": "Reduce crop yield"
+      },
+      {
+        "id": "d",
+        "text": "Increase pests"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-11",
+    "unit": 2,
+    "number": 11,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Organic manure in traditional farming was obtained from:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Animal and plant waste"
+      },
+      {
+        "id": "b",
+        "text": "Factories"
+      },
+      {
+        "id": "c",
+        "text": "Chemical industries"
+      },
+      {
+        "id": "d",
+        "text": "Imported materials"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-12",
+    "unit": 2,
+    "number": 12,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Sacred groves in India were protected to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Promote biodiversity conservation"
+      },
+      {
+        "id": "b",
+        "text": "Increase urban land"
+      },
+      {
+        "id": "c",
+        "text": "Expand agriculture"
+      },
+      {
+        "id": "d",
+        "text": "Support industries"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-13",
+    "unit": 2,
+    "number": 13,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Terrace farming helped in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preventing soil erosion"
+      },
+      {
+        "id": "b",
+        "text": "Flooding agricultural land"
+      },
+      {
+        "id": "c",
+        "text": "Reducing productivity"
+      },
+      {
+        "id": "d",
+        "text": "Eliminating irrigation"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-14",
+    "unit": 2,
+    "number": 14,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Post-Vedic sustainability practices emphasized:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resource regeneration"
+      },
+      {
+        "id": "b",
+        "text": "Resource exhaustion"
+      },
+      {
+        "id": "c",
+        "text": "Industrial dependence"
+      },
+      {
+        "id": "d",
+        "text": "Urban expansion"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-15",
+    "unit": 2,
+    "number": 15,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Traditional Indian houses were eco-friendly because they used:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Local materials and designs"
+      },
+      {
+        "id": "b",
+        "text": "Glass and steel"
+      },
+      {
+        "id": "c",
+        "text": "Imported construction methods"
+      },
+      {
+        "id": "d",
+        "text": "Artificial insulation only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-16",
+    "unit": 2,
+    "number": 16,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Environmental ethics in IKS encourage:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Responsible use of natural resources"
+      },
+      {
+        "id": "b",
+        "text": "Human dominance over nature"
+      },
+      {
+        "id": "c",
+        "text": "Rapid industrial growth"
+      },
+      {
+        "id": "d",
+        "text": "Commercial exploitation"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-17",
+    "unit": 2,
+    "number": 17,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Community-based resource management was important because:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resources were shared and protected collectively"
+      },
+      {
+        "id": "b",
+        "text": "It discouraged cooperation"
+      },
+      {
+        "id": "c",
+        "text": "It reduced environmental awareness"
+      },
+      {
+        "id": "d",
+        "text": "It promoted inequality"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-18",
+    "unit": 2,
+    "number": 18,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Rainwater harvesting was essential in ancient India due to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Seasonal rainfall patterns"
+      },
+      {
+        "id": "b",
+        "text": "Absence of rivers"
+      },
+      {
+        "id": "c",
+        "text": "Lack of technology"
+      },
+      {
+        "id": "d",
+        "text": "Excess water availability"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-19",
+    "unit": 2,
+    "number": 19,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Environmental sustainability in IKS aims at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Long-term ecological balance"
+      },
+      {
+        "id": "b",
+        "text": "Short-term benefits"
+      },
+      {
+        "id": "c",
+        "text": "Immediate economic gain"
+      },
+      {
+        "id": "d",
+        "text": "Rapid modernization"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-20",
+    "unit": 2,
+    "number": 20,
+    "topic": "Scientific and Technological Sustainability Practices (1-20)",
+    "text": "Which modern concept aligns closely with traditional sustainability practices?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Regenerative and circular practices"
+      },
+      {
+        "id": "b",
+        "text": "Linear economy"
+      },
+      {
+        "id": "c",
+        "text": "Over-industrialization"
+      },
+      {
+        "id": "d",
+        "text": "Resource monopolization"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-21",
+    "unit": 2,
+    "number": 21,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Indian Knowledge Systems contributed to the pharmaceutical industry mainly through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ayurveda and herbal medicine"
+      },
+      {
+        "id": "b",
+        "text": "Synthetic drug production"
+      },
+      {
+        "id": "c",
+        "text": "Imported medical systems"
+      },
+      {
+        "id": "d",
+        "text": "Chemical-based treatments"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-22",
+    "unit": 2,
+    "number": 22,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Traditional Indian agriculture promoted economic sustainability by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use of indigenous seeds and practices"
+      },
+      {
+        "id": "b",
+        "text": "Excessive use of chemicals"
+      },
+      {
+        "id": "c",
+        "text": "Dependence on imports"
+      },
+      {
+        "id": "d",
+        "text": "Industrial monoculture"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-23",
+    "unit": 2,
+    "number": 23,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Handicrafts in traditional India were important because they:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Supported local economies and skills"
+      },
+      {
+        "id": "b",
+        "text": "Reduced employment"
+      },
+      {
+        "id": "c",
+        "text": "Encouraged mass industrialization"
+      },
+      {
+        "id": "d",
+        "text": "Replaced agriculture"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-24",
+    "unit": 2,
+    "number": 24,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "The Indian textile tradition is best known for:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Handloom and natural dyes"
+      },
+      {
+        "id": "b",
+        "text": "Synthetic fabrics"
+      },
+      {
+        "id": "c",
+        "text": "Machine-only production"
+      },
+      {
+        "id": "d",
+        "text": "Imported raw materials"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-25",
+    "unit": 2,
+    "number": 25,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Khadi and handloom industries reflect IKS values of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Eco-friendly and self-reliant production"
+      },
+      {
+        "id": "b",
+        "text": "Fast fashion"
+      },
+      {
+        "id": "c",
+        "text": "Luxury consumption"
+      },
+      {
+        "id": "d",
+        "text": "Industrial dominance"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-26",
+    "unit": 2,
+    "number": 26,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Traditional cosmetics in India were mainly prepared using:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Natural herbs and plant extracts"
+      },
+      {
+        "id": "b",
+        "text": "Chemical compounds"
+      },
+      {
+        "id": "c",
+        "text": "Petroleum products"
+      },
+      {
+        "id": "d",
+        "text": "Artificial fragrances"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-27",
+    "unit": 2,
+    "number": 27,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Which sector benefited from IKS knowledge of plant-based formulations?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pharmaceuticals"
+      },
+      {
+        "id": "b",
+        "text": "Mining"
+      },
+      {
+        "id": "c",
+        "text": "Heavy engineering"
+      },
+      {
+        "id": "d",
+        "text": "Aviation"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-28",
+    "unit": 2,
+    "number": 28,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Eco-friendly innovations in IKS emphasize:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sustainable use of natural resources"
+      },
+      {
+        "id": "b",
+        "text": "Maximum waste generation"
+      },
+      {
+        "id": "c",
+        "text": "Short-term profit"
+      },
+      {
+        "id": "d",
+        "text": "Industrial pollution"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-29",
+    "unit": 2,
+    "number": 29,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Traditional industries in India were largely based on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Community-based production systems"
+      },
+      {
+        "id": "b",
+        "text": "Centralized factories"
+      },
+      {
+        "id": "c",
+        "text": "Foreign investment"
+      },
+      {
+        "id": "d",
+        "text": "Automated machinery"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-30",
+    "unit": 2,
+    "number": 30,
+    "topic": "Economic & Industrial Contributions (21–30)",
+    "text": "Economic practices in Indian Knowledge Systems aimed at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Balanced livelihood and sustainability"
+      },
+      {
+        "id": "b",
+        "text": "Profit maximization alone"
+      },
+      {
+        "id": "c",
+        "text": "Rapid urbanization"
+      },
+      {
+        "id": "d",
+        "text": "Resource exploitation"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-31",
+    "unit": 2,
+    "number": 31,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Ayurveda originated in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ancient India"
+      },
+      {
+        "id": "b",
+        "text": "Medieval India"
+      },
+      {
+        "id": "c",
+        "text": "Modern India"
+      },
+      {
+        "id": "d",
+        "text": "Colonial India"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-32",
+    "unit": 2,
+    "number": 32,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "The word ‘Ayurveda’ literally means:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Science of life"
+      },
+      {
+        "id": "b",
+        "text": "Science of medicine"
+      },
+      {
+        "id": "c",
+        "text": "Art of healing"
+      },
+      {
+        "id": "d",
+        "text": "Path of spirituality"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-33",
+    "unit": 2,
+    "number": 33,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Which of the following is NOT one of the Tridoshas?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agni"
+      },
+      {
+        "id": "b",
+        "text": "Vata"
+      },
+      {
+        "id": "c",
+        "text": "Pitta"
+      },
+      {
+        "id": "d",
+        "text": "Kapha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-34",
+    "unit": 2,
+    "number": 34,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Vata dosha is primarily associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Movement and communication"
+      },
+      {
+        "id": "b",
+        "text": "Digestion and metabolism"
+      },
+      {
+        "id": "c",
+        "text": "Structure and stability"
+      },
+      {
+        "id": "d",
+        "text": "Immunity"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-35",
+    "unit": 2,
+    "number": 35,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Pitta dosha mainly governs:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Digestion and metabolism"
+      },
+      {
+        "id": "b",
+        "text": "Circulation and movement"
+      },
+      {
+        "id": "c",
+        "text": "Growth and lubrication"
+      },
+      {
+        "id": "d",
+        "text": "Stability and strength"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-36",
+    "unit": 2,
+    "number": 36,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Kapha dosha is related to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Structure and immunity"
+      },
+      {
+        "id": "b",
+        "text": "Heat and transformation"
+      },
+      {
+        "id": "c",
+        "text": "Movement and respiration"
+      },
+      {
+        "id": "d",
+        "text": "Digestion only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-37",
+    "unit": 2,
+    "number": 37,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Yoga in Ayurveda primarily aims at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mental and spiritual well-being"
+      },
+      {
+        "id": "b",
+        "text": "Physical fitness alone"
+      },
+      {
+        "id": "c",
+        "text": "Competitive performance"
+      },
+      {
+        "id": "d",
+        "text": "Muscle building"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-38",
+    "unit": 2,
+    "number": 38,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Panchakarma in Ayurveda refers to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Five cleansing and detoxification therapies"
+      },
+      {
+        "id": "b",
+        "text": "Five yoga postures"
+      },
+      {
+        "id": "c",
+        "text": "Five dietary rules"
+      },
+      {
+        "id": "d",
+        "text": "Five herbal medicines"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-39",
+    "unit": 2,
+    "number": 39,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Rejuvenation practices in Ayurveda are known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rasayana"
+      },
+      {
+        "id": "b",
+        "text": "Shodhana"
+      },
+      {
+        "id": "c",
+        "text": "Abhyanga"
+      },
+      {
+        "id": "d",
+        "text": "Pranayama"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-40",
+    "unit": 2,
+    "number": 40,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Ayurvedic healing is considered holistic because it:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Addresses body, mind, and lifestyle"
+      },
+      {
+        "id": "b",
+        "text": "Treats symptoms only"
+      },
+      {
+        "id": "c",
+        "text": "Focuses only on medicines"
+      },
+      {
+        "id": "d",
+        "text": "Depends on surgery"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-41",
+    "unit": 2,
+    "number": 41,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Traditional Knowledge (TK) refers to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Knowledge passed through generations within communities"
+      },
+      {
+        "id": "b",
+        "text": "Modern industrial techniques"
+      },
+      {
+        "id": "c",
+        "text": "Imported scientific methods"
+      },
+      {
+        "id": "d",
+        "text": "Digitally generated data"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-42",
+    "unit": 2,
+    "number": 42,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "TK plays an important role in environmental conservation by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Encouraging sustainable use of natural resources"
+      },
+      {
+        "id": "b",
+        "text": "Promoting resource exploitation"
+      },
+      {
+        "id": "c",
+        "text": "Supporting industrial pollution"
+      },
+      {
+        "id": "d",
+        "text": "Ignoring ecological balance"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-43",
+    "unit": 2,
+    "number": 43,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Traditional Knowledge contributes to green technologies mainly through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nature-based and low-impact solutions"
+      },
+      {
+        "id": "b",
+        "text": "High-energy consumption methods"
+      },
+      {
+        "id": "c",
+        "text": "Chemical-intensive processes"
+      },
+      {
+        "id": "d",
+        "text": "Large-scale industrial systems"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-44",
+    "unit": 2,
+    "number": 44,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Which of the following is an example of TK-based environmental practice?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sacred grove protection"
+      },
+      {
+        "id": "b",
+        "text": "Nuclear power generation"
+      },
+      {
+        "id": "c",
+        "text": "Space technology"
+      },
+      {
+        "id": "d",
+        "text": "Heavy industrial manufacturing"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-45",
+    "unit": 2,
+    "number": 45,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Traditional water management practices are considered innovative because they:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Use locally available materials and knowledge"
+      },
+      {
+        "id": "b",
+        "text": "Require advanced machinery"
+      },
+      {
+        "id": "c",
+        "text": "Depend on external energy sources"
+      },
+      {
+        "id": "d",
+        "text": "Are highly expensive"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-46",
+    "unit": 2,
+    "number": 46,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Green technologies inspired by TK mainly aim to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Reduce environmental impact"
+      },
+      {
+        "id": "b",
+        "text": "Maximize profits"
+      },
+      {
+        "id": "c",
+        "text": "Increase resource extraction"
+      },
+      {
+        "id": "d",
+        "text": "Promote urbanization"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-47",
+    "unit": 2,
+    "number": 47,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Community participation is central to TK-based sustainability because:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Environmental management is collectively practiced"
+      },
+      {
+        "id": "b",
+        "text": "Knowledge is individually owned"
+      },
+      {
+        "id": "c",
+        "text": "It reduces cooperation"
+      },
+      {
+        "id": "d",
+        "text": "It encourages competition"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-48",
+    "unit": 2,
+    "number": 48,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "Traditional agricultural knowledge supports sustainability by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Maintaining soil fertility and biodiversity"
+      },
+      {
+        "id": "b",
+        "text": "Encouraging monoculture"
+      },
+      {
+        "id": "c",
+        "text": "Increasing chemical use"
+      },
+      {
+        "id": "d",
+        "text": "Reducing crop diversity"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-49",
+    "unit": 2,
+    "number": 49,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "TK-based innovations are often described as eco-friendly because they:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Work in harmony with nature"
+      },
+      {
+        "id": "b",
+        "text": "Depend on fossil fuels"
+      },
+      {
+        "id": "c",
+        "text": "Focus on rapid industrial growth"
+      },
+      {
+        "id": "d",
+        "text": "Ignore ecological limits"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-50",
+    "unit": 2,
+    "number": 50,
+    "topic": "Holistic Healthcare & TK Sustainability (31–50)",
+    "text": "The main objective of using TK in environmental conservation is to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ensure long-term ecological balance"
+      },
+      {
+        "id": "b",
+        "text": "Achieve short-term benefits"
+      },
+      {
+        "id": "c",
+        "text": "Increase industrial output"
+      },
+      {
+        "id": "d",
+        "text": "Promote urban expansion"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-51",
+    "unit": 2,
+    "number": 51,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "The main aim of government initiatives related to Traditional Knowledge is to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preserve and protect indigenous knowledge"
+      },
+      {
+        "id": "b",
+        "text": "Replace traditional systems"
+      },
+      {
+        "id": "c",
+        "text": "Promote industrial exploitation"
+      },
+      {
+        "id": "d",
+        "text": "Encourage foreign technologies"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-52",
+    "unit": 2,
+    "number": 52,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "The Traditional Knowledge Digital Library (TKDL) was established to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Prevent misuse and misappropriation of traditional knowledge"
+      },
+      {
+        "id": "b",
+        "text": "Promote modern patents only"
+      },
+      {
+        "id": "c",
+        "text": "Replace classical Indian texts"
+      },
+      {
+        "id": "d",
+        "text": "Support industrial monopolies"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-53",
+    "unit": 2,
+    "number": 53,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "TKDL mainly contains information related to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Traditional medicinal knowledge of India"
+      },
+      {
+        "id": "b",
+        "text": "Modern engineering techniques"
+      },
+      {
+        "id": "c",
+        "text": "Computer science databases"
+      },
+      {
+        "id": "d",
+        "text": "Space research data"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-54",
+    "unit": 2,
+    "number": 54,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "The Ministry of AYUSH is responsible for promoting:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ayurveda, Yoga, Unani, Siddha, and Homeopathy"
+      },
+      {
+        "id": "b",
+        "text": "Only allopathic medicine"
+      },
+      {
+        "id": "c",
+        "text": "Foreign medical systems"
+      },
+      {
+        "id": "d",
+        "text": "Industrial pharmaceuticals"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-55",
+    "unit": 2,
+    "number": 55,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "The full form of AYUSH is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ayurveda, Yoga, Unani, Siddha, and Homeopathy"
+      },
+      {
+        "id": "b",
+        "text": "Agriculture, Yoga, Unani, Science, and Health"
+      },
+      {
+        "id": "c",
+        "text": "Ayurveda, Yoga, Science, and Health"
+      },
+      {
+        "id": "d",
+        "text": "Agriculture, Unani, Siddha, and Health"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-56",
+    "unit": 2,
+    "number": 56,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "The National Innovation Foundation (NIF) supports:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Grassroots and traditional innovations"
+      },
+      {
+        "id": "b",
+        "text": "Corporate industrial projects"
+      },
+      {
+        "id": "c",
+        "text": "Imported technologies"
+      },
+      {
+        "id": "d",
+        "text": "Large multinational companies"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-57",
+    "unit": 2,
+    "number": 57,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "Community empowerment through NIF is achieved by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Recognizing and encouraging local innovators"
+      },
+      {
+        "id": "b",
+        "text": "Ignoring traditional practices"
+      },
+      {
+        "id": "c",
+        "text": "Promoting industrial dominance"
+      },
+      {
+        "id": "d",
+        "text": "Discouraging indigenous knowledge"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-58",
+    "unit": 2,
+    "number": 58,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "Geographical Indications (GI) are used to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Protect products linked to a specific region"
+      },
+      {
+        "id": "b",
+        "text": "Promote mass production"
+      },
+      {
+        "id": "c",
+        "text": "Encourage duplication of goods"
+      },
+      {
+        "id": "d",
+        "text": "Remove regional identity"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-59",
+    "unit": 2,
+    "number": 59,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "GI tagging benefits traditional communities by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Providing legal protection and economic recognition"
+      },
+      {
+        "id": "b",
+        "text": "Reducing product value"
+      },
+      {
+        "id": "c",
+        "text": "Discouraging local production"
+      },
+      {
+        "id": "d",
+        "text": "Promoting foreign brands"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-60",
+    "unit": 2,
+    "number": 60,
+    "topic": "Government Initiatives & Traditional Knowledge (51–60)",
+    "text": "Initiatives like TKDL, AYUSH, and NIF collectively help in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Preserving and promoting Indian Knowledge Systems"
+      },
+      {
+        "id": "b",
+        "text": "Eliminating traditional practices"
+      },
+      {
+        "id": "c",
+        "text": "Complete industrialization"
+      },
+      {
+        "id": "d",
+        "text": "Loss of indigenous knowledge"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-61",
+    "unit": 2,
+    "number": 61,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "Aryabhata is best known for his contributions to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mathematics and astronomy"
+      },
+      {
+        "id": "b",
+        "text": "Modern physics"
+      },
+      {
+        "id": "c",
+        "text": "Chemistry"
+      },
+      {
+        "id": "d",
+        "text": "Political science"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-62",
+    "unit": 2,
+    "number": 62,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "The concept of zero as a number was systematically developed by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Brahmagupta"
+      },
+      {
+        "id": "b",
+        "text": "Euclid"
+      },
+      {
+        "id": "c",
+        "text": "Archimedes"
+      },
+      {
+        "id": "d",
+        "text": "Pythagoras"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-63",
+    "unit": 2,
+    "number": 63,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "The decimal place value system originated in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ancient India"
+      },
+      {
+        "id": "b",
+        "text": "Ancient Greece"
+      },
+      {
+        "id": "c",
+        "text": "Ancient Rome"
+      },
+      {
+        "id": "d",
+        "text": "Medieval Europe"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-64",
+    "unit": 2,
+    "number": 64,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "Brahmagupta made significant contributions to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Algebra and arithmetic"
+      },
+      {
+        "id": "b",
+        "text": "Biology"
+      },
+      {
+        "id": "c",
+        "text": "Medicine"
+      },
+      {
+        "id": "d",
+        "text": "Architecture"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-65",
+    "unit": 2,
+    "number": 65,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "Trigonometric concepts such as sine (jy were developed in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ancient Indian mathematics"
+      },
+      {
+        "id": "b",
+        "text": "Modern Europe"
+      },
+      {
+        "id": "c",
+        "text": "Chinese mathematics"
+      },
+      {
+        "id": "d",
+        "text": "Egyptian mathematics"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-66",
+    "unit": 2,
+    "number": 66,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "Bhaskara I is known for his work mainly on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Trigonometry and astronomical calculations"
+      },
+      {
+        "id": "b",
+        "text": "Mechanical engineering"
+      },
+      {
+        "id": "c",
+        "text": "Metallurgy"
+      },
+      {
+        "id": "d",
+        "text": "Medical science"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-67",
+    "unit": 2,
+    "number": 67,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "Bhaskara II made early contributions related to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Calculus-like concepts and algebra"
+      },
+      {
+        "id": "b",
+        "text": "Quantum mechanics"
+      },
+      {
+        "id": "c",
+        "text": "Nuclear physics"
+      },
+      {
+        "id": "d",
+        "text": "Genetics"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-68",
+    "unit": 2,
+    "number": 68,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "Vedic Mathematics is mainly concerned with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mental calculation techniques"
+      },
+      {
+        "id": "b",
+        "text": "Industrial mathematics"
+      },
+      {
+        "id": "c",
+        "text": "Statistical software"
+      },
+      {
+        "id": "d",
+        "text": "Computer algorithms"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-69",
+    "unit": 2,
+    "number": 69,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "Ancient Indian mathematics influenced the world through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transmission of numerical and algebraic concepts"
+      },
+      {
+        "id": "b",
+        "text": "Military expansion"
+      },
+      {
+        "id": "c",
+        "text": "Industrial revolution"
+      },
+      {
+        "id": "d",
+        "text": "Colonial administration"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-70",
+    "unit": 2,
+    "number": 70,
+    "topic": "Ancient Indian Mathematics (61–70)",
+    "text": "The overall aim of mathematical innovations in IKS was to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Solve practical and astronomical problems"
+      },
+      {
+        "id": "b",
+        "text": "Promote industrialization"
+      },
+      {
+        "id": "c",
+        "text": "Encourage commercial trade only"
+      },
+      {
+        "id": "d",
+        "text": "Support warfare"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-71",
+    "unit": 2,
+    "number": 71,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "The Iron Pillar of Delhi is famous for its:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Resistance to corrosion"
+      },
+      {
+        "id": "b",
+        "text": "Decorative carvings"
+      },
+      {
+        "id": "c",
+        "text": "Modern construction"
+      },
+      {
+        "id": "d",
+        "text": "Use of cement"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-72",
+    "unit": 2,
+    "number": 72,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "The Iron Pillar reflects ancient Indian knowledge of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Metallurgy"
+      },
+      {
+        "id": "b",
+        "text": "Painting"
+      },
+      {
+        "id": "c",
+        "text": "Architecture only"
+      },
+      {
+        "id": "d",
+        "text": "Sculpture"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-73",
+    "unit": 2,
+    "number": 73,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "Wootz steel was well known for its:",
+    "options": [
+      {
+        "id": "a",
+        "text": "High quality and strength"
+      },
+      {
+        "id": "b",
+        "text": "Low durability"
+      },
+      {
+        "id": "c",
+        "text": "Industrial mass production"
+      },
+      {
+        "id": "d",
+        "text": "Synthetic composition"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-74",
+    "unit": 2,
+    "number": 74,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "Wootz steel from India was mainly used to make:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Swords and tools"
+      },
+      {
+        "id": "b",
+        "text": "Pottery"
+      },
+      {
+        "id": "c",
+        "text": "Jewellery"
+      },
+      {
+        "id": "d",
+        "text": "Coins"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-75",
+    "unit": 2,
+    "number": 75,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "Ancient Indian zinc extraction was significant because it:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Used distillation techniques"
+      },
+      {
+        "id": "b",
+        "text": "Relied on imports"
+      },
+      {
+        "id": "c",
+        "text": "Was accidental"
+      },
+      {
+        "id": "d",
+        "text": "Was chemically unknown"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-76",
+    "unit": 2,
+    "number": 76,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "Zinc was first produced on a large scale in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ancient India"
+      },
+      {
+        "id": "b",
+        "text": "Medieval Europe"
+      },
+      {
+        "id": "c",
+        "text": "Modern America"
+      },
+      {
+        "id": "d",
+        "text": "Ancient China"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-77",
+    "unit": 2,
+    "number": 77,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "Laboratory practices in ancient India were related to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Metallurgy and alchemy"
+      },
+      {
+        "id": "b",
+        "text": "Space science"
+      },
+      {
+        "id": "c",
+        "text": "Nuclear energy"
+      },
+      {
+        "id": "d",
+        "text": "Robotics"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-78",
+    "unit": 2,
+    "number": 78,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "Ancient metallurgical knowledge was transmitted through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Texts and practical traditions"
+      },
+      {
+        "id": "b",
+        "text": "Digital media"
+      },
+      {
+        "id": "c",
+        "text": "Industrial manuals"
+      },
+      {
+        "id": "d",
+        "text": "Online platforms"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-79",
+    "unit": 2,
+    "number": 79,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "The durability of ancient Indian metals shows:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Advanced scientific understanding"
+      },
+      {
+        "id": "b",
+        "text": "Lack of experimentation"
+      },
+      {
+        "id": "c",
+        "text": "Random success"
+      },
+      {
+        "id": "d",
+        "text": "Foreign influence only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-80",
+    "unit": 2,
+    "number": 80,
+    "topic": "Material Science and Metallurgy (71–80)",
+    "text": "Indian metallurgical practices mainly focused on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Practical applications"
+      },
+      {
+        "id": "b",
+        "text": "Decorative use only"
+      },
+      {
+        "id": "c",
+        "text": "Artistic expression"
+      },
+      {
+        "id": "d",
+        "text": "Luxury trade"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-81",
+    "unit": 2,
+    "number": 81,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Ancient Indian science viewed the universe as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Interconnected and holistic"
+      },
+      {
+        "id": "b",
+        "text": "Random and chaotic"
+      },
+      {
+        "id": "c",
+        "text": "Mechanically isolated"
+      },
+      {
+        "id": "d",
+        "text": "Completely materialistic"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-82",
+    "unit": 2,
+    "number": 82,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Panchabhutas refer to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Five fundamental elements"
+      },
+      {
+        "id": "b",
+        "text": "Five planets"
+      },
+      {
+        "id": "c",
+        "text": "Five senses"
+      },
+      {
+        "id": "d",
+        "text": "Five scriptures"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-83",
+    "unit": 2,
+    "number": 83,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "The five elements include earth, water, fire, air, and:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Space"
+      },
+      {
+        "id": "b",
+        "text": "Metal"
+      },
+      {
+        "id": "c",
+        "text": "Light"
+      },
+      {
+        "id": "d",
+        "text": "Energy"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-84",
+    "unit": 2,
+    "number": 84,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Panchabhutas represent ancient understanding of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Matter and life"
+      },
+      {
+        "id": "b",
+        "text": "Industry"
+      },
+      {
+        "id": "c",
+        "text": "Warfare"
+      },
+      {
+        "id": "d",
+        "text": "Commerce"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-85",
+    "unit": 2,
+    "number": 85,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Ancient Indian thinkers recognized gravity as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A natural force"
+      },
+      {
+        "id": "b",
+        "text": "A supernatural event"
+      },
+      {
+        "id": "c",
+        "text": "An illusion"
+      },
+      {
+        "id": "d",
+        "text": "A modern concept"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-86",
+    "unit": 2,
+    "number": 86,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Celestial mechanics in ancient India dealt with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Motion of heavenly bodies"
+      },
+      {
+        "id": "b",
+        "text": "Chemical reactions"
+      },
+      {
+        "id": "c",
+        "text": "Human anatomy"
+      },
+      {
+        "id": "d",
+        "text": "Ocean currents"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-87",
+    "unit": 2,
+    "number": 87,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Sage Agastya is associated with early ideas of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Electrical energy"
+      },
+      {
+        "id": "b",
+        "text": "Nuclear power"
+      },
+      {
+        "id": "c",
+        "text": "Solar panels"
+      },
+      {
+        "id": "d",
+        "text": "Magnetism"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-88",
+    "unit": 2,
+    "number": 88,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Agastya’s model of the battery shows:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Experimental scientific thinking"
+      },
+      {
+        "id": "b",
+        "text": "Mythical imagination only"
+      },
+      {
+        "id": "c",
+        "text": "Industrial technology"
+      },
+      {
+        "id": "d",
+        "text": "Fictional concepts"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-89",
+    "unit": 2,
+    "number": 89,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Vedic cosmology explains the universe in terms of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cyclic time"
+      },
+      {
+        "id": "b",
+        "text": "Linear time"
+      },
+      {
+        "id": "c",
+        "text": "Random events"
+      },
+      {
+        "id": "d",
+        "text": "Industrial growth"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-90",
+    "unit": 2,
+    "number": 90,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Ancient Indian timekeeping was based on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Astronomical observations"
+      },
+      {
+        "id": "b",
+        "text": "Mechanical clocks"
+      },
+      {
+        "id": "c",
+        "text": "Digital systems"
+      },
+      {
+        "id": "d",
+        "text": "Atomic devices"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-91",
+    "unit": 2,
+    "number": 91,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Planetary models in ancient India described:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Motion of planets"
+      },
+      {
+        "id": "b",
+        "text": "Chemical reactions"
+      },
+      {
+        "id": "c",
+        "text": "Earth’s interior"
+      },
+      {
+        "id": "d",
+        "text": "Weather patterns"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-92",
+    "unit": 2,
+    "number": 92,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Solar and lunar phenomena were studied mainly to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Understand eclipses and calendars"
+      },
+      {
+        "id": "b",
+        "text": "Promote astrology only"
+      },
+      {
+        "id": "c",
+        "text": "Support agriculture alone"
+      },
+      {
+        "id": "d",
+        "text": "Encourage rituals only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-93",
+    "unit": 2,
+    "number": 93,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Ancient texts mention the velocity of light as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A measurable quantity"
+      },
+      {
+        "id": "b",
+        "text": "An imaginary idea"
+      },
+      {
+        "id": "c",
+        "text": "A modern discovery only"
+      },
+      {
+        "id": "d",
+        "text": "A myth"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-94",
+    "unit": 2,
+    "number": 94,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Vimaana Shastra is associated with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ancient Indian aeronautics"
+      },
+      {
+        "id": "b",
+        "text": "Naval engineering"
+      },
+      {
+        "id": "c",
+        "text": "Civil construction"
+      },
+      {
+        "id": "d",
+        "text": "Mechanical tools"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-95",
+    "unit": 2,
+    "number": 95,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Vimaanas described in ancient texts are:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Flying machines"
+      },
+      {
+        "id": "b",
+        "text": "Water vehicles"
+      },
+      {
+        "id": "c",
+        "text": "Agricultural tools"
+      },
+      {
+        "id": "d",
+        "text": "Musical instruments"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-96",
+    "unit": 2,
+    "number": 96,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Ancient Indian theories of flight indicate:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Technological imagination and innovation"
+      },
+      {
+        "id": "b",
+        "text": "Industrial mass production"
+      },
+      {
+        "id": "c",
+        "text": "Modern aviation only"
+      },
+      {
+        "id": "d",
+        "text": "Space travel"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-97",
+    "unit": 2,
+    "number": 97,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Vimaana concepts emphasize:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Propulsion and movement"
+      },
+      {
+        "id": "b",
+        "text": "Decoration and art"
+      },
+      {
+        "id": "c",
+        "text": "Trade and commerce"
+      },
+      {
+        "id": "d",
+        "text": "Metallurgy only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-98",
+    "unit": 2,
+    "number": 98,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "Ancient propulsion concepts were based on:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Natural forces and materials"
+      },
+      {
+        "id": "b",
+        "text": "Fossil fuels"
+      },
+      {
+        "id": "c",
+        "text": "Electricity grids"
+      },
+      {
+        "id": "d",
+        "text": "Nuclear energy"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-99",
+    "unit": 2,
+    "number": 99,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "The study of Vimaanas shows:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Curiosity about science and technology"
+      },
+      {
+        "id": "b",
+        "text": "Lack of scientific thought"
+      },
+      {
+        "id": "c",
+        "text": "Dependence on magic"
+      },
+      {
+        "id": "d",
+        "text": "Pure mythology only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "2-100",
+    "unit": 2,
+    "number": 100,
+    "topic": "Science, Astronomy, Cosmology & Technology (81–100)",
+    "text": "The significance of Vimaana Shastra lies in its:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Contribution to early technological thought"
+      },
+      {
+        "id": "b",
+        "text": "Practical aviation use today"
+      },
+      {
+        "id": "c",
+        "text": "Military dominance"
+      },
+      {
+        "id": "d",
+        "text": "Industrial production"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-1",
+    "unit": 3,
+    "number": 1,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "The word “Veda” is derived from the Sanskrit root “vid,” meaning:",
+    "options": [
+      {
+        "id": "a",
+        "text": "To know"
+      },
+      {
+        "id": "b",
+        "text": "To worship"
+      },
+      {
+        "id": "c",
+        "text": "To sacrifice"
+      },
+      {
+        "id": "d",
+        "text": "To write"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-2",
+    "unit": 3,
+    "number": 2,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "The Rigveda primarily consists of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hymns praising natural and cosmic forces"
+      },
+      {
+        "id": "b",
+        "text": "Musical compositions"
+      },
+      {
+        "id": "c",
+        "text": "Legal codes"
+      },
+      {
+        "id": "d",
+        "text": "Historical narratives"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-3",
+    "unit": 3,
+    "number": 3,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "The Atharvaveda mainly deals with:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Healing and practical aspects of life"
+      },
+      {
+        "id": "b",
+        "text": "War strategies"
+      },
+      {
+        "id": "c",
+        "text": "Royal administration"
+      },
+      {
+        "id": "d",
+        "text": "Temple architecture"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-4",
+    "unit": 3,
+    "number": 4,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "The Upanishads primarily emphasize:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Philosophical inquiry and self-knowledge"
+      },
+      {
+        "id": "b",
+        "text": "Temple construction"
+      },
+      {
+        "id": "c",
+        "text": "Ritual sacrifice"
+      },
+      {
+        "id": "d",
+        "text": "Political governance"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-5",
+    "unit": 3,
+    "number": 5,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "The Puranas belong to which category of texts?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Smriti"
+      },
+      {
+        "id": "b",
+        "text": "Shruti"
+      },
+      {
+        "id": "c",
+        "text": "Vedanga"
+      },
+      {
+        "id": "d",
+        "text": "Upaveda"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-6",
+    "unit": 3,
+    "number": 6,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "Traditionally, how many major Puranas are there?",
+    "options": [
+      {
+        "id": "a",
+        "text": "18"
+      },
+      {
+        "id": "b",
+        "text": "12"
+      },
+      {
+        "id": "c",
+        "text": "10"
+      },
+      {
+        "id": "d",
+        "text": "4"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-7",
+    "unit": 3,
+    "number": 7,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "The Ramayana is traditionally attributed to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Valmiki"
+      },
+      {
+        "id": "b",
+        "text": "Vyasa"
+      },
+      {
+        "id": "c",
+        "text": "Kalidasa"
+      },
+      {
+        "id": "d",
+        "text": "Panini"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-8",
+    "unit": 3,
+    "number": 8,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "The Mahabharata presents dharma as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Situational and complex"
+      },
+      {
+        "id": "b",
+        "text": "Fixed and unchanging"
+      },
+      {
+        "id": "c",
+        "text": "Always simple and clear"
+      },
+      {
+        "id": "d",
+        "text": "Unimportant"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-9",
+    "unit": 3,
+    "number": 9,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "Karma Yoga, Bhakti Yoga, and Jnana Yoga are explained in the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bhagavad Gita"
+      },
+      {
+        "id": "b",
+        "text": "Vedas"
+      },
+      {
+        "id": "c",
+        "text": "Puranas"
+      },
+      {
+        "id": "d",
+        "text": "Aranyakas"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-10",
+    "unit": 3,
+    "number": 10,
+    "topic": "3.1 - Literature and Intellectual Traditions: Vedas, Upanisads, Puranas, Ramayana Mahabhartha(1-10)",
+    "text": "The transition from Vedic ritual to Upanishadic philosophy marks a movement from:",
+    "options": [
+      {
+        "id": "a",
+        "text": "External ritual to internal introspection"
+      },
+      {
+        "id": "b",
+        "text": "Polytheism to atheism"
+      },
+      {
+        "id": "c",
+        "text": "War to peace"
+      },
+      {
+        "id": "d",
+        "text": "Myth to science"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-11",
+    "unit": 3,
+    "number": 11,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "Which historical period is Kalidasa generally associated with?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gupta Period"
+      },
+      {
+        "id": "b",
+        "text": "Mauryan Period"
+      },
+      {
+        "id": "c",
+        "text": "Mughal Period"
+      },
+      {
+        "id": "d",
+        "text": "Vedic Period"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-12",
+    "unit": 3,
+    "number": 12,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "Which of the following is a famous drama written by Kalidasa?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Abhijnanasakuntalam"
+      },
+      {
+        "id": "b",
+        "text": "Kadambari"
+      },
+      {
+        "id": "c",
+        "text": "Harshacharita"
+      },
+      {
+        "id": "d",
+        "text": "Hitopadesha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-13",
+    "unit": 3,
+    "number": 13,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "Banabhatta served in the court of which ruler?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Harshavardhana"
+      },
+      {
+        "id": "b",
+        "text": "Chandragupta Maurya"
+      },
+      {
+        "id": "c",
+        "text": "Ashoka"
+      },
+      {
+        "id": "d",
+        "text": "Krishnadevaraya"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-14",
+    "unit": 3,
+    "number": 14,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "Harshacharita is an example of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Historical prose"
+      },
+      {
+        "id": "b",
+        "text": "Dramatic poetry"
+      },
+      {
+        "id": "c",
+        "text": "Devotional hymn"
+      },
+      {
+        "id": "d",
+        "text": "Epic narrative"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-15",
+    "unit": 3,
+    "number": 15,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "The Tirukkural was composed by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Thiruvalluvar"
+      },
+      {
+        "id": "b",
+        "text": "Banabhatta"
+      },
+      {
+        "id": "c",
+        "text": "Kalidasa"
+      },
+      {
+        "id": "d",
+        "text": "Narayana"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-16",
+    "unit": 3,
+    "number": 16,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "The three sections of the Tirukkural are Aram, Porul, and:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Inbam"
+      },
+      {
+        "id": "b",
+        "text": "Dharma"
+      },
+      {
+        "id": "c",
+        "text": "Moksha"
+      },
+      {
+        "id": "d",
+        "text": "Satya"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-17",
+    "unit": 3,
+    "number": 17,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "The Panchatantra primarily aims to teach:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Political wisdom and diplomacy"
+      },
+      {
+        "id": "b",
+        "text": "Ritual practices"
+      },
+      {
+        "id": "c",
+        "text": "Astronomical knowledge"
+      },
+      {
+        "id": "d",
+        "text": "Medical science"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-18",
+    "unit": 3,
+    "number": 18,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "The Jataka tales narrate",
+    "options": [
+      {
+        "id": "a",
+        "text": "Previous lives of the Buddha"
+      },
+      {
+        "id": "b",
+        "text": "Stories of Hindu kings"
+      },
+      {
+        "id": "c",
+        "text": "Greek legends"
+      },
+      {
+        "id": "d",
+        "text": "Jain Tirthankaras"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-19",
+    "unit": 3,
+    "number": 19,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "The Ajanta cave murals are inspired by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jataka tales"
+      },
+      {
+        "id": "b",
+        "text": "Tirukkural couplets"
+      },
+      {
+        "id": "c",
+        "text": "Panchatantra stories"
+      },
+      {
+        "id": "d",
+        "text": "Raghuvamsa"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-20",
+    "unit": 3,
+    "number": 20,
+    "topic": "3.2 - Classical Literature:  Kalidasa, Banabhatta, Tirukkural, Panchatantra, Jataka Tales and Hitopadesha (11-20)",
+    "text": "A major literary feature common to Panchatantra and Hitopadesha is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Animal fables conveying moral lessons"
+      },
+      {
+        "id": "b",
+        "text": "Historical narration"
+      },
+      {
+        "id": "c",
+        "text": "Use of epic similes"
+      },
+      {
+        "id": "d",
+        "text": "Strict religious doctrine"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-21",
+    "unit": 3,
+    "number": 21,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "The Dravidian language family is generally divided into how many branches?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Four"
+      },
+      {
+        "id": "b",
+        "text": "Two"
+      },
+      {
+        "id": "c",
+        "text": "Three"
+      },
+      {
+        "id": "d",
+        "text": "Five"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-22",
+    "unit": 3,
+    "number": 22,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "Telugu belongs to which branch of the Dravidian language family?",
+    "options": [
+      {
+        "id": "a",
+        "text": "South-Central Dravidian"
+      },
+      {
+        "id": "b",
+        "text": "Northern Dravidian"
+      },
+      {
+        "id": "c",
+        "text": "Central Dravidian"
+      },
+      {
+        "id": "d",
+        "text": "Southern Dravidian"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-23",
+    "unit": 3,
+    "number": 23,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "Which branch do Tamil, Kannada, and Malayalam belong to?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Southern"
+      },
+      {
+        "id": "b",
+        "text": "Northern"
+      },
+      {
+        "id": "c",
+        "text": "Central"
+      },
+      {
+        "id": "d",
+        "text": "South-Central"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-24",
+    "unit": 3,
+    "number": 24,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "The Sangam period of Tamil literature is approximately dated between:",
+    "options": [
+      {
+        "id": "a",
+        "text": "300 BCE – 300 CE"
+      },
+      {
+        "id": "b",
+        "text": "1000–500 BCE"
+      },
+      {
+        "id": "c",
+        "text": "600–900 CE"
+      },
+      {
+        "id": "d",
+        "text": "1200–1500 CE"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-25",
+    "unit": 3,
+    "number": 25,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "Sangam literature is divided into two main themes: Akam and:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Puram"
+      },
+      {
+        "id": "b",
+        "text": "Bhakti"
+      },
+      {
+        "id": "c",
+        "text": "Champu"
+      },
+      {
+        "id": "d",
+        "text": "Vachana"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-26",
+    "unit": 3,
+    "number": 26,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "The earliest known Kannada inscription is the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Halmidi inscription"
+      },
+      {
+        "id": "b",
+        "text": "Ashokan Edict"
+      },
+      {
+        "id": "c",
+        "text": "Erragudipadu inscription"
+      },
+      {
+        "id": "d",
+        "text": "Pattadakal inscription"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-27",
+    "unit": 3,
+    "number": 27,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "Vachana literature in Kannada is associated with which movement?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lingayat (Sharan movement)"
+      },
+      {
+        "id": "b",
+        "text": "Bhakti"
+      },
+      {
+        "id": "c",
+        "text": "Sangam"
+      },
+      {
+        "id": "d",
+        "text": "Jain reform"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-28",
+    "unit": 3,
+    "number": 28,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "Malayalam emerged as a distinct language around:",
+    "options": [
+      {
+        "id": "a",
+        "text": "9th century CE"
+      },
+      {
+        "id": "b",
+        "text": "5th century CE"
+      },
+      {
+        "id": "c",
+        "text": "3rd century BCE"
+      },
+      {
+        "id": "d",
+        "text": "15th century CE"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-29",
+    "unit": 3,
+    "number": 29,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "The literary style that blends Tamil and Sanskrit in Malayalam is called:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Manipravalam"
+      },
+      {
+        "id": "b",
+        "text": "Vachana"
+      },
+      {
+        "id": "c",
+        "text": "Champu"
+      },
+      {
+        "id": "d",
+        "text": "Prabandha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-30",
+    "unit": 3,
+    "number": 30,
+    "topic": "3.3 - Dravidian Languages and Literary Heritage – Kannada, Tamil (Sangam, Malayalam, Telugu) (21-30)",
+    "text": "A common feature shared by Dravidian languages is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Agglutinative morphology and retroflex consonants"
+      },
+      {
+        "id": "b",
+        "text": "Absence of verb conjugation"
+      },
+      {
+        "id": "c",
+        "text": "Use of Roman script"
+      },
+      {
+        "id": "d",
+        "text": "Lack of literary tradition"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-31",
+    "unit": 3,
+    "number": 31,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "Ethical and value-based knowledge in Indian traditions is primarily derived from:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Sacred texts and cultural narratives"
+      },
+      {
+        "id": "b",
+        "text": "Political documents"
+      },
+      {
+        "id": "c",
+        "text": "Trade manuals"
+      },
+      {
+        "id": "d",
+        "text": "Foreign accounts"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-32",
+    "unit": 3,
+    "number": 32,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "Which of the following is a foundational Hindu sacred text mentioned in the unit?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bhagavad-Gita"
+      },
+      {
+        "id": "b",
+        "text": "Lotus Sutra"
+      },
+      {
+        "id": "c",
+        "text": "Zend Avesta"
+      },
+      {
+        "id": "d",
+        "text": "Tripitaka"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-33",
+    "unit": 3,
+    "number": 33,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "The concept of interconnectedness in Hindu thought is symbolized in the myth of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Purusha"
+      },
+      {
+        "id": "b",
+        "text": "Rama"
+      },
+      {
+        "id": "c",
+        "text": "Arjuna"
+      },
+      {
+        "id": "d",
+        "text": "Buddha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-34",
+    "unit": 3,
+    "number": 34,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "The doctrine that actions produce corresponding consequences across lifetimes is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Karma"
+      },
+      {
+        "id": "b",
+        "text": "Dharma"
+      },
+      {
+        "id": "c",
+        "text": "Moksha"
+      },
+      {
+        "id": "d",
+        "text": "Nirvana"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-35",
+    "unit": 3,
+    "number": 35,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "The four stages of life described in the Laws of Manu include student, householder, forest dweller, and:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Renunciant"
+      },
+      {
+        "id": "b",
+        "text": "Warrior"
+      },
+      {
+        "id": "c",
+        "text": "Merchant"
+      },
+      {
+        "id": "d",
+        "text": "King"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-36",
+    "unit": 3,
+    "number": 36,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "The ultimate goal in Buddhism is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Enlightenment and Nirvana"
+      },
+      {
+        "id": "b",
+        "text": "Heaven"
+      },
+      {
+        "id": "c",
+        "text": "Salvation through sacrifice"
+      },
+      {
+        "id": "d",
+        "text": "Material prosperity"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-37",
+    "unit": 3,
+    "number": 37,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "The Noble Eightfold Path includes all of the following EXCEPT:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Right inheritance"
+      },
+      {
+        "id": "b",
+        "text": "Right speech"
+      },
+      {
+        "id": "c",
+        "text": "Right livelihood"
+      },
+      {
+        "id": "d",
+        "text": "Right mindfulness"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-38",
+    "unit": 3,
+    "number": 38,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "The Five Precepts in Buddhism include abstaining from:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Killing and false speech"
+      },
+      {
+        "id": "b",
+        "text": "Eating meat"
+      },
+      {
+        "id": "c",
+        "text": "Marriage"
+      },
+      {
+        "id": "d",
+        "text": "Travel"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-39",
+    "unit": 3,
+    "number": 39,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "Buddhism rejects the idea of a permanent:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Self (Atman)"
+      },
+      {
+        "id": "b",
+        "text": "Moral law"
+      },
+      {
+        "id": "c",
+        "text": "Community"
+      },
+      {
+        "id": "d",
+        "text": "Discipline"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-40",
+    "unit": 3,
+    "number": 40,
+    "topic": "3.4 - Ethical and Value-Based Knowledge in Sacred Texts and Cultural Narratives (31-40)",
+    "text": "Ethical knowledge in sacred traditions is primarily intended to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Transform character and promote harmony"
+      },
+      {
+        "id": "b",
+        "text": "Preserve political power"
+      },
+      {
+        "id": "c",
+        "text": "Provide entertainment"
+      },
+      {
+        "id": "d",
+        "text": "Encourage isolation"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-41",
+    "unit": 3,
+    "number": 41,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "Two major urban centers of the Indus Valley Civilization were:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Harappa and Mohenjo-daro"
+      },
+      {
+        "id": "b",
+        "text": "Pataliputra and Taxila"
+      },
+      {
+        "id": "c",
+        "text": "Ujjain and Mathura"
+      },
+      {
+        "id": "d",
+        "text": "Lothal and Varanasi"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-42",
+    "unit": 3,
+    "number": 42,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "Most Indus seals were made from:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Steatite"
+      },
+      {
+        "id": "b",
+        "text": "Marble"
+      },
+      {
+        "id": "c",
+        "text": "Bronze"
+      },
+      {
+        "id": "d",
+        "text": "Terracotta"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-43",
+    "unit": 3,
+    "number": 43,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "Indus seals were primarily used for:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Marking ownership and trade goods"
+      },
+      {
+        "id": "b",
+        "text": "Religious sacrifices"
+      },
+      {
+        "id": "c",
+        "text": "Royal decoration"
+      },
+      {
+        "id": "d",
+        "text": "Temple rituals only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-44",
+    "unit": 3,
+    "number": 44,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "The most frequently depicted animal motif on Indus seals is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Humped bull"
+      },
+      {
+        "id": "b",
+        "text": "Elephant"
+      },
+      {
+        "id": "c",
+        "text": "Tiger"
+      },
+      {
+        "id": "d",
+        "text": "Horse"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-45",
+    "unit": 3,
+    "number": 45,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "The so-called “unicorn” motif in Indus art is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "A mythical or symbolic figure"
+      },
+      {
+        "id": "b",
+        "text": "A known zoological species"
+      },
+      {
+        "id": "c",
+        "text": "A foreign import"
+      },
+      {
+        "id": "d",
+        "text": "A royal emblem only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-46",
+    "unit": 3,
+    "number": 46,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "The famous “Priest-King” sculpture was discovered at:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Mohenjo-daro"
+      },
+      {
+        "id": "b",
+        "text": "Harappa"
+      },
+      {
+        "id": "c",
+        "text": "Lothal"
+      },
+      {
+        "id": "d",
+        "text": "Dholavira"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-47",
+    "unit": 3,
+    "number": 47,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "Female terracotta figurines are often interpreted as symbols of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Fertility"
+      },
+      {
+        "id": "b",
+        "text": "Warfare"
+      },
+      {
+        "id": "c",
+        "text": "Trade"
+      },
+      {
+        "id": "d",
+        "text": "Royal authority"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-48",
+    "unit": 3,
+    "number": 48,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "The absence of large temples in Indus cities suggests that art was:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Integrated into daily life"
+      },
+      {
+        "id": "b",
+        "text": "Limited to royal courts"
+      },
+      {
+        "id": "c",
+        "text": "Completely absent"
+      },
+      {
+        "id": "d",
+        "text": "Controlled by priests only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-49",
+    "unit": 3,
+    "number": 49,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "The seated yogic figure on some seals is often interpreted as a proto-form of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Shiva (Pashupati)"
+      },
+      {
+        "id": "b",
+        "text": "Indra"
+      },
+      {
+        "id": "c",
+        "text": "Vishnu"
+      },
+      {
+        "id": "d",
+        "text": "Buddha"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-50",
+    "unit": 3,
+    "number": 50,
+    "topic": "3.5 - Art and Architecture: Indus Valley Artifacts and Symbols (41-50)",
+    "text": "Indus artifacts indicate a society that emphasized:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Economic integration and symbolic communication"
+      },
+      {
+        "id": "b",
+        "text": "Monumental royal propaganda"
+      },
+      {
+        "id": "c",
+        "text": "Nomadic culture"
+      },
+      {
+        "id": "d",
+        "text": "Complete isolation"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-51",
+    "unit": 3,
+    "number": 51,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The three major styles of Hindu temple architecture are:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nagara, Dravidian, Vesara"
+      },
+      {
+        "id": "b",
+        "text": "Mauryan, Gupta, Chola"
+      },
+      {
+        "id": "c",
+        "text": "Indo-Islamic, Mughal, Rajput"
+      },
+      {
+        "id": "d",
+        "text": "Gandhara, Mathura, Amaravati"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-52",
+    "unit": 3,
+    "number": 52,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The superstructure above the sanctum in North Indian temples is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gopuram"
+      },
+      {
+        "id": "b",
+        "text": "Vimana"
+      },
+      {
+        "id": "c",
+        "text": "Amalaka"
+      },
+      {
+        "id": "d",
+        "text": "Shikhara"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-53",
+    "unit": 3,
+    "number": 53,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The Dravidian style is characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pyramid-shaped vimana and tall gopurams"
+      },
+      {
+        "id": "b",
+        "text": "Curvilinear shikhara"
+      },
+      {
+        "id": "c",
+        "text": "Absence of boundary walls"
+      },
+      {
+        "id": "d",
+        "text": "Star-shaped base"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-54",
+    "unit": 3,
+    "number": 54,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The raised platform on which Nagara temples are often built is called:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Jagati"
+      },
+      {
+        "id": "b",
+        "text": "Vahana"
+      },
+      {
+        "id": "c",
+        "text": "Amalaka"
+      },
+      {
+        "id": "d",
+        "text": "Prakara"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-55",
+    "unit": 3,
+    "number": 55,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The Brihadeeswara Temple at Thanjavur was built by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Cholas"
+      },
+      {
+        "id": "b",
+        "text": "Pallavas"
+      },
+      {
+        "id": "c",
+        "text": "Chalukyas"
+      },
+      {
+        "id": "d",
+        "text": "Rashtrakutas"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-56",
+    "unit": 3,
+    "number": 56,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The Shore Temple at Mahabalipuram is associated with which dynasty?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pallava"
+      },
+      {
+        "id": "b",
+        "text": "Chola"
+      },
+      {
+        "id": "c",
+        "text": "Gupta"
+      },
+      {
+        "id": "d",
+        "text": "Hoysala"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-57",
+    "unit": 3,
+    "number": 57,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The Vesara style flourished mainly in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Deccan region"
+      },
+      {
+        "id": "b",
+        "text": "South India"
+      },
+      {
+        "id": "c",
+        "text": "North India"
+      },
+      {
+        "id": "d",
+        "text": "Eastern India"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-58",
+    "unit": 3,
+    "number": 58,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The Kailasa Temple at Ellora was built by the:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rashtrakutas"
+      },
+      {
+        "id": "b",
+        "text": "Cholas"
+      },
+      {
+        "id": "c",
+        "text": "Pallavas"
+      },
+      {
+        "id": "d",
+        "text": "Guptas"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-59",
+    "unit": 3,
+    "number": 59,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The Konark Sun Temple represents which sub-school of Nagara architecture?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kalinga (Odisha)"
+      },
+      {
+        "id": "b",
+        "text": "Solanki"
+      },
+      {
+        "id": "c",
+        "text": "Chandela"
+      },
+      {
+        "id": "d",
+        "text": "Rashtrakutas"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-60",
+    "unit": 3,
+    "number": 60,
+    "topic": "3.6 Temple Architecture: Nagara, Dravidian, and Vesara Styles (51-60)",
+    "text": "The Virupaksha Temple at Pattadakal is associated with which architectural style?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Vesara"
+      },
+      {
+        "id": "b",
+        "text": "Nagara"
+      },
+      {
+        "id": "c",
+        "text": "Dravidian"
+      },
+      {
+        "id": "d",
+        "text": "Indo-Islamic"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-61",
+    "unit": 3,
+    "number": 61,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "Folk art is primarily characterized by:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Collective community expression"
+      },
+      {
+        "id": "b",
+        "text": "Individual authorship"
+      },
+      {
+        "id": "c",
+        "text": "Textual codification"
+      },
+      {
+        "id": "d",
+        "text": "Court patronage"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-62",
+    "unit": 3,
+    "number": 62,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "Unlike classical traditions, folk art is mainly transmitted through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Oral transmission"
+      },
+      {
+        "id": "b",
+        "text": "Written manuscripts"
+      },
+      {
+        "id": "c",
+        "text": "Institutional academies"
+      },
+      {
+        "id": "d",
+        "text": "Digital archives"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-63",
+    "unit": 3,
+    "number": 63,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "Warli painting is traditionally executed using:",
+    "options": [
+      {
+        "id": "a",
+        "text": "White rice paste on mud background"
+      },
+      {
+        "id": "b",
+        "text": "Oil paints on canvas"
+      },
+      {
+        "id": "c",
+        "text": "Gold foil on wood"
+      },
+      {
+        "id": "d",
+        "text": "Watercolor on silk"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-64",
+    "unit": 3,
+    "number": 64,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "Pattachitra painting is closely associated with the worship of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Lord Jagannath"
+      },
+      {
+        "id": "b",
+        "text": "Lord Shiva"
+      },
+      {
+        "id": "c",
+        "text": "Lord Krishna"
+      },
+      {
+        "id": "d",
+        "text": "Goddess Durga"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-65",
+    "unit": 3,
+    "number": 65,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "Gond painting is known for its:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Dot and line patterns"
+      },
+      {
+        "id": "b",
+        "text": "Gold leaf decoration"
+      },
+      {
+        "id": "c",
+        "text": "Marble inlay work"
+      },
+      {
+        "id": "d",
+        "text": "Abstract cubism"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-66",
+    "unit": 3,
+    "number": 66,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "The term ‘Kalamkari’ literally means:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Pen work"
+      },
+      {
+        "id": "b",
+        "text": "Temple art"
+      },
+      {
+        "id": "c",
+        "text": "Gold painting"
+      },
+      {
+        "id": "d",
+        "text": "Scroll painting"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-67",
+    "unit": 3,
+    "number": 67,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "Tanjore painting is distinguished by its use of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Gold foil and semi-precious stones"
+      },
+      {
+        "id": "b",
+        "text": "Rice paste and mud"
+      },
+      {
+        "id": "c",
+        "text": "Charcoal and ash"
+      },
+      {
+        "id": "d",
+        "text": "Only black and white colors"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-68",
+    "unit": 3,
+    "number": 68,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "Phad painting from Rajasthan is traditionally presented as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Scroll-based narratives"
+      },
+      {
+        "id": "b",
+        "text": "Wall murals"
+      },
+      {
+        "id": "c",
+        "text": "Canvas portraits"
+      },
+      {
+        "id": "d",
+        "text": "Textile embroidery"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-69",
+    "unit": 3,
+    "number": 69,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "Folk craft traditions are often transmitted through:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Family-based artisan lineages"
+      },
+      {
+        "id": "b",
+        "text": "University degrees"
+      },
+      {
+        "id": "c",
+        "text": "Government training programs only"
+      },
+      {
+        "id": "d",
+        "text": "Foreign collaborations"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-70",
+    "unit": 3,
+    "number": 70,
+    "topic": "3.7 Folk Art and Craft Traditions (61-70)",
+    "text": "One major contemporary challenge faced by folk art traditions is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Industrial production and commercialization"
+      },
+      {
+        "id": "b",
+        "text": "Excessive royal patronage"
+      },
+      {
+        "id": "c",
+        "text": "Lack of historical roots"
+      },
+      {
+        "id": "d",
+        "text": "Absence of symbolic meaning"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-71",
+    "unit": 3,
+    "number": 71,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "Indian classical dance is primarily codified in which ancient text?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Natyashastra"
+      },
+      {
+        "id": "b",
+        "text": "Arthashastra"
+      },
+      {
+        "id": "c",
+        "text": "Manusmriti"
+      },
+      {
+        "id": "d",
+        "text": "Rigveda"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-72",
+    "unit": 3,
+    "number": 72,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "The aesthetic experience relished by the audience in classical dance is known as:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rasa"
+      },
+      {
+        "id": "b",
+        "text": "Tala"
+      },
+      {
+        "id": "c",
+        "text": "Bhava"
+      },
+      {
+        "id": "d",
+        "text": "Mudra"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-73",
+    "unit": 3,
+    "number": 73,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "How many classical Rasas are traditionally recognized?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Nine"
+      },
+      {
+        "id": "b",
+        "text": "Eight"
+      },
+      {
+        "id": "c",
+        "text": "Seven"
+      },
+      {
+        "id": "d",
+        "text": "Ten"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-74",
+    "unit": 3,
+    "number": 74,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "Gestural language used in classical dance to convey meaning is called:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Hasta Mudras"
+      },
+      {
+        "id": "b",
+        "text": "Tala"
+      },
+      {
+        "id": "c",
+        "text": "Swar"
+      },
+      {
+        "id": "d",
+        "text": "Margam"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-75",
+    "unit": 3,
+    "number": 75,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "Bharatanatyam originated in which Indian state?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tamil Nadu"
+      },
+      {
+        "id": "b",
+        "text": "Odisha"
+      },
+      {
+        "id": "c",
+        "text": "Kerala"
+      },
+      {
+        "id": "d",
+        "text": "Assam"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-76",
+    "unit": 3,
+    "number": 76,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "Kathak is particularly known for:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Rapid spins and intricate footwork"
+      },
+      {
+        "id": "b",
+        "text": "Three-bend posture"
+      },
+      {
+        "id": "c",
+        "text": "Dramatic makeup"
+      },
+      {
+        "id": "d",
+        "text": "Brass plate performance"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-77",
+    "unit": 3,
+    "number": 77,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "The tribhangi posture is a distinctive feature of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Odissi"
+      },
+      {
+        "id": "b",
+        "text": "Kathak"
+      },
+      {
+        "id": "c",
+        "text": "Manipuri"
+      },
+      {
+        "id": "d",
+        "text": "Sattriya"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-78",
+    "unit": 3,
+    "number": 78,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "The performance on a brass plate is a special feature of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Kuchipudi"
+      },
+      {
+        "id": "b",
+        "text": "Mohiniyattam"
+      },
+      {
+        "id": "c",
+        "text": "Manipuri"
+      },
+      {
+        "id": "d",
+        "text": "Kathak"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-79",
+    "unit": 3,
+    "number": 79,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "The three foundational elements of Indian classical music that support dance are:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raga, Tala, Swar"
+      },
+      {
+        "id": "b",
+        "text": "Shruti, Laya, Rasa"
+      },
+      {
+        "id": "c",
+        "text": "Bhava, Rasa, Mudra"
+      },
+      {
+        "id": "d",
+        "text": "Natya, Nritya, Nritta"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-80",
+    "unit": 3,
+    "number": 80,
+    "topic": "3.8 Performing Arts and Music: Classical Dance Forms. (71-80)",
+    "text": "Classical dance evolved historically from:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Tribal and folk traditions through codification"
+      },
+      {
+        "id": "b",
+        "text": "Only royal courts"
+      },
+      {
+        "id": "c",
+        "text": "Only temple rituals"
+      },
+      {
+        "id": "d",
+        "text": "Western theatrical influence"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-81",
+    "unit": 3,
+    "number": 81,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "The roots of Indian classical music can be traced to which Veda?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Samaveda"
+      },
+      {
+        "id": "b",
+        "text": "Rigveda"
+      },
+      {
+        "id": "c",
+        "text": "Yajurveda"
+      },
+      {
+        "id": "d",
+        "text": "Atharvaveda"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-82",
+    "unit": 3,
+    "number": 82,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "Indian classical music is primarily based on which two core elements?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Raga and Tala"
+      },
+      {
+        "id": "b",
+        "text": "Shruti and Smriti"
+      },
+      {
+        "id": "c",
+        "text": "Bhava and Rasa"
+      },
+      {
+        "id": "d",
+        "text": "Shruti and Laya"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-83",
+    "unit": 3,
+    "number": 83,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "The concept of “Rasa” in Indian aesthetics refers to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Aesthetic emotion"
+      },
+      {
+        "id": "b",
+        "text": "Rhythm pattern"
+      },
+      {
+        "id": "c",
+        "text": "Musical scale"
+      },
+      {
+        "id": "d",
+        "text": "Dramatic dialogue"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-84",
+    "unit": 3,
+    "number": 84,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "Carnatic music is predominantly practiced in:",
+    "options": [
+      {
+        "id": "a",
+        "text": "South India"
+      },
+      {
+        "id": "b",
+        "text": "North India"
+      },
+      {
+        "id": "c",
+        "text": "West India"
+      },
+      {
+        "id": "d",
+        "text": "Northeast India"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-85",
+    "unit": 3,
+    "number": 85,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "The Trinity of Carnatic music includes Tyagaraja, Muthuswami Dikshitar, and:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Syama Sastri"
+      },
+      {
+        "id": "b",
+        "text": "Bhasa"
+      },
+      {
+        "id": "c",
+        "text": "Kalidasa"
+      },
+      {
+        "id": "d",
+        "text": "Bharata Muni"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-86",
+    "unit": 3,
+    "number": 86,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "The foundational text of Indian theatre and music theory is:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Natyashastra"
+      },
+      {
+        "id": "b",
+        "text": "Arthashastra"
+      },
+      {
+        "id": "c",
+        "text": "Manusmriti"
+      },
+      {
+        "id": "d",
+        "text": "Mahabharata"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-87",
+    "unit": 3,
+    "number": 87,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "Lokadharmi style in theatre refers to:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Realistic representation of daily life"
+      },
+      {
+        "id": "b",
+        "text": "Stylized representation"
+      },
+      {
+        "id": "c",
+        "text": "Symbolic acting"
+      },
+      {
+        "id": "d",
+        "text": "Mythological storytelling only"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-88",
+    "unit": 3,
+    "number": 88,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "Folk theatre traditions like Ramleela and Rasleela are categorized under:",
+    "options": [
+      {
+        "id": "a",
+        "text": "Ritual Theatre"
+      },
+      {
+        "id": "b",
+        "text": "Theatre of Entertainment"
+      },
+      {
+        "id": "c",
+        "text": "Modern Theatre"
+      },
+      {
+        "id": "d",
+        "text": "Court Theatre"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-89",
+    "unit": 3,
+    "number": 89,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "Yakshagana is a traditional theatre form of:",
+    "options": [
+      {
+        "id": "a",
+        "text": "South India"
+      },
+      {
+        "id": "b",
+        "text": "North India"
+      },
+      {
+        "id": "c",
+        "text": "East India"
+      },
+      {
+        "id": "d",
+        "text": "Central India"
+      }
+    ],
+    "correct": "a"
+  },
+  {
+    "id": "3-90",
+    "unit": 3,
+    "number": 90,
+    "topic": "3.9 Classical Music Traditions; Traditional Theatre; Folk Arts (81-90)",
+    "text": "Madhubani painting is associated with which state?",
+    "options": [
+      {
+        "id": "a",
+        "text": "Bihar"
+      },
+      {
+        "id": "b",
+        "text": "Maharashtra"
+      },
+      {
+        "id": "c",
+        "text": "Odisha"
+      },
+      {
+        "id": "d",
+        "text": "Gujarat"
+      }
+    ],
+    "correct": "a"
+  }
+]
