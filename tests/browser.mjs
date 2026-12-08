@@ -70,7 +70,79 @@ async function snap(p, name) {
   await p.screenshot({ path: join(dir, name + ".png") });
 }
 
-try {
+const first = lookup.get("3-1");
+const second = lookup.get("3-2");
+const secondAnswer = second.options.find((o) => o.id === second.correct).text;
+
+async function waitForQuestionFocus(p, question) {
+  await p.getByRole("heading", { name: question.text, exact: true })
+    .and(p.locator(":focus")).waitFor();
+}
+
+async function answerSecondAndRevisitBoth(p) {
+  await btn(p, "Next").click();
+  await waitForQuestionFocus(p, second);
+  const attempt = await data(p);
+  assert.equal(attempt.items[attempt.pos].id, second.id);
+  const position = attempt.items[1].order.indexOf(second.correct);
+  for (let n = 0; n <= position; n++) await p.keyboard.press("Tab");
+  const choice = p.locator(".option").filter({ hasText: secondAnswer });
+  assert(await choice.evaluate((el) => el === document.activeElement));
+  await p.keyboard.press("Enter");
+  await choice.getByText("✓ Correct", { exact: true }).waitFor();
+
+  for (const [action, question, answer, label] of [
+    ["Previous", first, "b", "× Your answer · Incorrect"],
+    ["Next", second, second.correct, "✓ Correct"],
+  ]) {
+    await btn(p, action).click();
+    await waitForQuestionFocus(p, question);
+    const text = question.options.find((o) => o.id === answer).text;
+    await p.locator(".option").filter({ hasText: text })
+      .getByText(label, { exact: true }).waitFor();
+    const saved = await data(p);
+    assert.equal(saved.items[saved.pos].id, question.id);
+    assert.deepEqual(
+      saved.items.filter((i) => i.answer !== null).map((i) => [i.id, i.answer]),
+      [[first.id, "b"], [second.id, second.correct]],
+    );
+  }
+}
+
+async function verifyTwoAnswerReview(p) {
+  const rows = p.locator(".review");
+  await rows.last().waitFor();
+  assert.equal(await rows.count(), 90);
+  const attempt = await data(p);
+  for (const [index, question, answer] of [[0, first, "b"], [1, second, second.correct]]) {
+    const row = rows.filter({ has: p.getByRole("heading", { name: question.text, exact: true }) });
+    const item = attempt.items[index];
+    assert.equal(item.id, question.id);
+    for (const [label, id] of [["Your answer", answer], ["Correct answer", question.correct]]) {
+      const letter = "ABCD"[item.order.indexOf(id)];
+      const text = question.options.find((o) => o.id === id).text;
+      await row.getByText(label + " · " + letter + " · " + text, { exact: true }).waitFor();
+    }
+  }
+  assert.equal(await rows.getByText("Your answer · Unanswered", { exact: true }).count(), 88);
+  assert.match(await p.locator(".results").innerText(), /1 correct · 1 incorrect · 88 unanswered/);
+}
+
+async function keyboardRegression() {
+  const p = await pageAt();
+  await p.getByRole("button", { name: /Unit 3 · 90/ }).click();
+  const wrong = p.locator(".option").filter({ hasText: "To worship" });
+  await wrong.click();
+  await wrong.getByText("× Your answer · Incorrect", { exact: true }).waitFor();
+  await answerSecondAndRevisitBoth(p);
+  await btn(p, "Finish").click();
+  assert.match(await p.locator("dialog").innerText(), /88 unanswered questions/);
+  await btn(p, "Submit attempt").click();
+  await p.waitForURL("**/results");
+  await verifyTwoAnswerReview(p);
+}
+
+async function fullSuite() {
   const p = await pageAt();
   await p.goto(url + "/results");
   await btn(p, "Start a quiz").click();
@@ -113,10 +185,7 @@ try {
   );
   assert.equal((await data(p)).items[0].answer, "b");
   await snap(p, "mobile-quiz");
-  await btn(p, "Next").click();
-  a = await data(p);
-  await p.locator(".option").nth(a.items[1].order.indexOf("a")).press("Enter");
-  await p.locator(".right").waitFor();
+  await answerSecondAndRevisitBoth(p);
   const peer = await p.context().newPage();
   await peer.addInitScript(() =>
     window.addEventListener(
@@ -134,15 +203,7 @@ try {
   await peer.waitForURL("**/results");
   await peer.close();
   await p.reload();
-  assert.equal(await p.locator(".review").count(), 90);
-  assert.match(
-    await p.locator(".results").innerText(),
-    /1 correct · 1 incorrect · 88 unanswered/,
-  );
-  assert.match(
-    await p.locator(".review").first().innerText(),
-    /Your answer · [A-D] · To worship\s+Correct answer · [A-D] · To know/,
-  );
+  await verifyTwoAnswerReview(p);
   await snap(p, "mobile-results");
   await btn(p, "Review mistakes").click();
   assert.equal(await p.locator(".review").count(), 89);
@@ -293,9 +354,18 @@ try {
   await p.reload();
   await fits(p);
   assert(await p.locator("h1").isVisible());
+}
+
+try {
+  if (process.argv.includes("--keyboard")) {
+    await keyboardRegression();
+    console.log("Two-answer keyboard regression passed");
+  } else {
+    await fullSuite();
+    console.log("Production browser checks passed. Layout screenshots: " + dir);
+  }
   assert.deepEqual(errors, []);
   assert.deepEqual(external, []);
-  console.log("Production browser checks passed. Layout screenshots: " + dir);
 } finally {
   await browser.close();
   await server.close();
